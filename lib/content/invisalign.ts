@@ -69,7 +69,7 @@ export const invisalignDoctor = {
 export const invisalignFaqs: FAQ[] = [
   {
     question: '¿Cuánto tiempo dura el tratamiento con Invisalign?',
-    answer: 'El tratamiento promedio dura entre 12 y 18 meses, pero muchos pacientes ven resultados significativos en los primeros 3 a 6 meses. El tiempo exacto depende de la complejidad de tu caso.',
+    answer: 'Entre 18 y 24 meses aproximadamente, y muchos pacientes ven cambios en los primeros 3 a 6 meses. Es un aproximado: cada caso es distinto y algunos tratamientos pueden tomar más tiempo. La Dra. Melissa Reneé te da tu tiempo estimado en la evaluación.',
   },
   {
     question: '¿Es doloroso el tratamiento con Invisalign?',

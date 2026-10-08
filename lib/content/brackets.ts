@@ -40,7 +40,7 @@ export const bracketsComparison = {
     { label: 'Apariencia', values: ['Metálicos, visibles.', 'Del color del diente. Casi imperceptibles a un metro.', 'Metálicos o cerámicos, según el modelo.'] },
     { label: 'Cómo sostienen el alambre', values: ['Con ligas.', 'Con ligas.', 'Sin ligas: el bracket sujeta el alambre por sí solo.'] },
     { label: 'Fricción y comodidad', values: ['Estándar.', 'Estándar.', 'Menos fricción, movimientos más eficientes.'] },
-    { label: 'Tiempo de tratamiento', values: ['18 a 24 meses en promedio.', '18 a 24 meses en promedio.', 'Hasta 6 meses menos en casos comparables.'] },
+    { label: 'Tiempo de tratamiento', values: ['12 a 18 meses aprox.', '12 a 18 meses aprox.', '12 a 18 meses aprox. En algunos casos, menos.'] },
     { label: 'Higiene', values: ['Placa se acumula en las ligas.', 'Placa se acumula en las ligas.', 'Más fáciles de mantener limpios.'] },
     { label: 'Costo', values: ['El más económico.', 'Un poco más que los metálicos.', 'Varía según el sistema.'] },
     { label: 'Ideal para', values: ['Cualquier caso y presupuestos ajustados.', 'Adultos que quieren discreción sin pasarse a Invisalign.', 'Agendas ocupadas y quien quiere terminar antes.'] },
@@ -75,7 +75,7 @@ export const bracketsFaqs: FAQ[] = [
   },
   {
     question: '¿Cuánto tiempo dura el tratamiento con brackets?',
-    answer: 'El tratamiento promedio dura entre 18 y 24 meses, pero puede variar según la complejidad del caso. Muchos pacientes ven mejoras significativas en los primeros 6 meses. Con brackets autoligados, los tiempos se reducen aún más.',
+    answer: 'Entre 12 y 18 meses aproximadamente, y muchos pacientes ven cambios en los primeros 6 meses. Con brackets autoligados, en algunos casos puede ser menos. Es un aproximado: cada caso es distinto y algunos tratamientos pueden tomar más tiempo. La Dra. Melissa Reneé te da tu tiempo estimado en la evaluación.',
   },
   {
     question: '¿Cuál es la diferencia entre brackets metálicos, cerámicos y autoligados?',
@@ -112,7 +112,7 @@ export const bracketsFaqs: FAQ[] = [
     question: '¿Por qué los brackets autoligados son más rápidos?',
     answer: [
       'El sistema autoligado nació para resolver una limitación de los brackets tradicionales: el roce entre el alambre y la liga que lo sostiene. Ese roce frena los movimientos. Sin la liga, el alambre se mueve con menos resistencia y los dientes responden más rápido.',
-      'En la práctica eso se traduce en tratamientos que pueden ser hasta 6 meses más cortos en casos comparables y citas de control más espaciadas. Como el sistema requiere menos ajustes mecánicos, las visitas mensuales pueden pasar a ser bimestrales, lo cual es una ventaja real para gente con agendas ocupadas.',
+      'En la práctica eso se traduce en tratamientos que pueden ser más cortos en casos comparables y citas de control más espaciadas. Como el sistema requiere menos ajustes mecánicos, las visitas mensuales pueden pasar a ser bimestrales, lo cual es una ventaja real para gente con agendas ocupadas.',
       'Hay un detalle importante: la rapidez también depende del paciente. Asistir a tus citas, mantener la higiene y cuidar los brackets sigue siendo lo que más impacta el tiempo final. Los autoligados aceleran el sistema, no eliminan tu parte del trabajo.',
     ],
   },

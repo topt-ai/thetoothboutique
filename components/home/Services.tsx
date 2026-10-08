@@ -11,7 +11,7 @@ const services = [
     bullets: [
       'Invisalign Doctor Provider',
       'Escaneo 3D: ves el resultado antes de empezar',
-      'Tratamientos de 12 a 18 meses en promedio',
+      'De 18 a 24 meses aprox., según tu caso',
     ],
     link: '/invisalign',
   },
