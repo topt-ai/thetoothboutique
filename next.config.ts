@@ -22,7 +22,14 @@ const nextConfig: NextConfig = {
     ];
   },
   async redirects() {
-    return [{ source: '/nosotros', destination: '/dra-melissa-renee', permanent: true }];
+    return [
+      { source: '/nosotros', destination: '/dra-melissa-renee', permanent: true },
+      // URLs heredadas que Google todavía rastrea (Search Console las reporta como 404):
+      // /home de un sitio anterior y los .html del sitio en Vite.
+      { source: '/home', destination: '/', permanent: true },
+      { source: '/index.html', destination: '/', permanent: true },
+      { source: '/:page(invisalign|brackets|blanqueamiento).html', destination: '/:page', permanent: true },
+    ];
   },
 };
 
