@@ -5,11 +5,11 @@ import { SITE } from '@/lib/site';
 export const invisalignMeta = {
   path: '/invisalign',
   title: 'Invisalign en San Salvador | Alineadores transparentes cerca de ti – The Tooth Boutique',
-  description: 'Invisalign en San Salvador: alineadores transparentes, cómodos y efectivos. Tratamientos más rápidos y con menos molestias. Agenda tu cita en The Tooth Boutique, Zona Rosa, San Salvador.',
+  description: 'Invisalign en San Salvador: alineadores transparentes, cómodos y casi invisibles. Sin alambres que rocen y te los quitas para comer. Agenda tu cita en The Tooth Boutique, Zona Rosa, San Salvador.',
   ogTitle: 'Invisalign San Salvador | The Tooth Boutique',
   image: '/invisalign-san-salvador-clinica.webp',
   serviceName: 'Invisalign San Salvador',
-  serviceDescription: 'Alineadores transparentes Invisalign en San Salvador. Resultados rápidos y discretos con la Dra. Melissa Reneé, Invisalign Doctor Provider.',
+  serviceDescription: 'Alineadores transparentes Invisalign en San Salvador. Cómodos y discretos, con la Dra. Melissa Reneé, Invisalign Doctor Provider.',
 };
 
 export const invisalignHero = {
@@ -41,7 +41,6 @@ export const invisalignComparison = {
     { label: 'Comer y cepillarse', values: ['Te los quitas. Comes lo que quieras y te cepillas como siempre.', 'Fijos. Hay alimentos duros y pegajosos que conviene evitar.'] },
     { label: 'Comodidad', values: ['Sin roces de alambres en mejillas ni labios. Ligera presión los primeros días de cada alineador.', 'Molestias leves los primeros días después de cada ajuste.'] },
     { label: 'Controles', values: ['Normalmente cada 4 semanas, a veces cada 6.', 'Aproximadamente cada 4 semanas.'] },
-    { label: 'Duración promedio', values: ['12 a 18 meses. Cambios visibles entre el mes 3 y el 6.', '18 a 24 meses. Menos con autoligados.'] },
     { label: 'Ideal para', values: ['Adultos y profesionales que no quieren cambiar su imagen durante el tratamiento.', 'Casos de cualquier complejidad y presupuestos más ajustados.'] },
   ],
 };

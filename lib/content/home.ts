@@ -29,7 +29,7 @@ export const homeFaqs: FAQ[] = [
   },
   {
     question: '¿Puedo cambiar a Invisalign si ya empecé con brackets?',
-    answer: 'Sí es posible. Los tratamientos con Invisalign suelen ser más rápidos y cómodos, y en muchos casos se puede hacer la transición dependiendo de la etapa del tratamiento actual.',
+    answer: 'Sí, en muchos casos se puede. Depende de la etapa en que va tu tratamiento. Muchos pacientes hacen el cambio porque Invisalign es más cómodo y casi no se nota. En la evaluación la doctora revisa tu caso y te dice si conviene.',
   },
   {
     question: '¿Dónde está ubicada The Tooth Boutique?',

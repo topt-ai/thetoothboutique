@@ -45,8 +45,8 @@ export default function WhyInvisalign() {
     },
     {
       number: '03',
-      title: 'Rápido',
-      body: 'Resultados visibles desde los primeros meses. Tratamientos completos en promedio de 12 a 18 meses, muchos casos menos.',
+      title: 'Cómodo',
+      body: 'Sin alambres ni brackets que rocen mejillas o labios. Solo sientes una ligera presión los primeros días de cada alineador.',
     },
     {
       number: '04',

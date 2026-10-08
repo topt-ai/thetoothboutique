@@ -7,7 +7,7 @@ const services = [
     image: '/invisalign-tratamiento-card.webp',
     tag: 'Alineadores Invisibles',
     title: 'Invisalign',
-    body: 'Alineadores transparentes con resultados rápidos y discretos. Sin alambres, sin molestias. Ideal para adultos y profesionales que quieren sonreír con confianza desde el primer mes.',
+    body: 'Alineadores transparentes, cómodos y casi invisibles. Sin alambres que rocen. Ideal para adultos y profesionales que quieren sonreír con confianza desde el primer mes.',
     bullets: [
       'Invisalign Doctor Provider',
       'Escaneo 3D: ves el resultado antes de empezar',

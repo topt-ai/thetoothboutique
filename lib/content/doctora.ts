@@ -27,7 +27,7 @@ export const doctoraApproach = [
   },
   {
     title: 'Terminar antes',
-    body: 'Invisalign en promedio de 12 a 18 meses, brackets de 18 a 24 y menos con autoligados. Controles cada 4 semanas para que nada se atrase.',
+    body: 'Un plan claro desde el primer día y controles cada 4 semanas para que nada se atrase.',
   },
   {
     title: 'Tecnología de punta',
