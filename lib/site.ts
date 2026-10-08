@@ -8,8 +8,9 @@ export const SITE = {
   whatsapp: 'https://wa.me/50379056000',
   email: 'hola@thetoothboutique.com',
   address: {
-    street: 'Century Tower, Zona Rosa',
-    short: 'Century Tower, Zona Rosa, San Salvador',
+    // Igual al perfil de Google, letra por letra. street + locality = full.
+    street: 'Century Tower, Locales 2A y 2B, Bulevar del Hipódromo #293, Colonia San Benito',
+    full: 'Century Tower, Locales 2A y 2B, Bulevar del Hipódromo #293, Colonia San Benito, San Salvador',
     locality: 'San Salvador',
     region: 'San Salvador',
     postalCode: '1101',

@@ -57,7 +57,7 @@ export const doctoraFaqs: FAQ[] = [
   },
   {
     question: '¿Dónde atiende la Dra. Melissa Reneé?',
-    answer: `En The Tooth Boutique, ${SITE.address.street}, San Salvador. Horario: ${SITE.hours.weekdays}, ${SITE.hours.saturday}.`,
+    answer: `En The Tooth Boutique, ${SITE.address.full}. Horario: ${SITE.hours.weekdays}, ${SITE.hours.saturday}.`,
   },
   {
     question: '¿Qué incluye la primera consulta con la doctora?',

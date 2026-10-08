@@ -54,7 +54,7 @@ export default function DraMelissa() {
           <div className="flex flex-col gap-4 mb-10">
             <div className="font-mono text-[11px] text-accent uppercase tracking-wider">Universidad Francisco Marroquín · Máster en Ortodoncia</div>
             <div className="font-mono text-[11px] text-accent uppercase tracking-wider">Invisalign Doctor Provider</div>
-            <div className="font-mono text-[11px] text-accent uppercase tracking-wider">Century Tower, Zona Rosa, San Salvador</div>
+            <div className="font-mono text-[11px] text-accent uppercase tracking-wider">{SITE.address.full}</div>
           </div>
 
           <Link

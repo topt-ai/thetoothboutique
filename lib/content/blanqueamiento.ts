@@ -76,7 +76,7 @@ export const blanqueamientoFaqs: FAQ[] = [
     question: '¿Cómo funciona el blanqueamiento dental en detalle?',
     answer: [
       'El blanqueamiento profesional usa un gel blanqueador en concentración alta que solo un odontólogo puede manejar de forma segura. El gel se aplica directamente sobre el esmalte, penetra el diente y deshace las manchas que causan el color amarillento u oscuro de los dientes. El resultado es un blanco más claro, sin alterar la estructura del diente.',
-      'En The Tooth Boutique, en Century Tower, Zona Rosa, San Salvador, usamos un sistema de blanqueamiento que combina el gel con luz LED activadora. La luz acelera la acción del gel y permite obtener resultados de 5 a 7 tonos más blanco en una sola sesión de 30 minutos. Otros sistemas requieren varias citas repartidas en semanas para llegar al mismo nivel, y el cambio después de la primera suele ser poco visible.',
+      `En The Tooth Boutique, en ${SITE.address.full}, usamos un sistema de blanqueamiento que combina el gel con luz LED activadora. La luz acelera la acción del gel y permite obtener resultados de 5 a 7 tonos más blanco en una sola sesión de 30 minutos. Otros sistemas requieren varias citas repartidas en semanas para llegar al mismo nivel, y el cambio después de la primera suele ser poco visible.`,
       'Antes del tratamiento protegemos las encías y los labios para que el gel solo actúe sobre el esmalte. No hay dolor: es uno de los procedimientos más sencillos que ofrecemos.',
     ],
   },

@@ -65,7 +65,7 @@ export default function Contact() {
           <div className="w-full md:w-[55%] h-[360px] md:h-auto min-h-[360px]">
             <iframe
               src={SITE.mapEmbed}
-              title="Ubicación de The Tooth Boutique en Century Tower, Zona Rosa, San Salvador"
+              title={`Ubicación de The Tooth Boutique en ${SITE.address.full}`}
               className="w-full h-full rounded-[20px] border border-accent/15"
               loading="lazy"
             ></iframe>

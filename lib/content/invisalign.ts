@@ -102,7 +102,7 @@ export const invisalignFaqs: FAQ[] = [
   {
     question: '¿Cómo es el proceso paso a paso en The Tooth Boutique?',
     answer: [
-      'Tu tratamiento empieza con una consulta en nuestra clínica de Century Tower, Zona Rosa, San Salvador. La Dra. Melissa Reneé revisa tu sonrisa, conversa contigo sobre lo que quieres cambiar y evalúa si Invisalign es la mejor opción para tu caso.',
+      `Tu tratamiento empieza con una consulta en nuestra clínica de ${SITE.address.full}. La Dra. Melissa Reneé revisa tu sonrisa, conversa contigo sobre lo que quieres cambiar y evalúa si Invisalign es la mejor opción para tu caso.`,
       'Si decides avanzar, el siguiente paso es el escaneo digital 3D. Este escaneo reemplaza los moldes incómodos de yeso de antes: en pocos minutos tenemos un modelo digital exacto de tu boca. Con esa información diseñamos tu plan de tratamiento y te mostramos en pantalla, antes de empezar, cómo se moverán tus dientes mes a mes y cómo se verá tu sonrisa al final.',
       'Una vez apruebas el plan, tus alineadores se imprimen a medida y los recibimos en la clínica entre dos y cuatro semanas. En la cita de entrega te explicamos cómo usarlos, te damos el primer juego y resolvemos cada duda. A partir de ahí vienes a controles cada 4 semanas aproximadamente para que la doctora confirme que los movimientos van según lo planeado.',
     ],

@@ -9,7 +9,7 @@ export const bracketsMeta = {
   ogTitle: 'Brackets San Salvador | The Tooth Boutique',
   image: '/brackets-san-salvador-clinica.webp',
   serviceName: 'Brackets San Salvador',
-  serviceDescription: 'Brackets metálicos, cerámicos y autoligados en San Salvador. Ortodoncia precisa con la Dra. Melissa Reneé en Century Tower, Zona Rosa.',
+  serviceDescription: `Brackets metálicos, cerámicos y autoligados en San Salvador. Ortodoncia precisa con la Dra. Melissa Reneé en ${SITE.address.full}.`,
 };
 
 export const bracketsHero = {
@@ -88,7 +88,7 @@ export const bracketsFaqs: FAQ[] = [
   {
     question: '¿Cómo es el proceso desde la primera cita hasta el retiro?',
     answer: [
-      'Todo empieza con una consulta de evaluación en The Tooth Boutique, Century Tower, Zona Rosa, San Salvador. La Dra. Melissa Reneé examina tu mordida, hace un escaneo 3D y, si es necesario, solicita radiografías adicionales para ver hueso y raíces. Con esa información construye un plan de tratamiento detallado y te explica las opciones de brackets, los tiempos estimados y la inversión.',
+      `Todo empieza con una consulta de evaluación en The Tooth Boutique, ${SITE.address.full}. La Dra. Melissa Reneé examina tu mordida, hace un escaneo 3D y, si es necesario, solicita radiografías adicionales para ver hueso y raíces. Con esa información construye un plan de tratamiento detallado y te explica las opciones de brackets, los tiempos estimados y la inversión.`,
       'El día de la colocación es indoloro. Limpiamos el esmalte, aplicamos un adhesivo dental y colocamos cada bracket en una posición específica que la doctora calcula con base en tu plan. Después se conecta el primer alambre, que es delgado y flexible para que el cambio inicial sea suave. La cita dura entre 60 y 90 minutos y sales listo para retomar tu día.',
       'A partir de ahí vienes a controles aproximadamente cada 4 semanas, sin importar el tipo de bracket. En cada visita la doctora cambia el alambre, ajusta fuerzas y revisa el avance. Cuando los dientes llegan a su posición final, retiramos los brackets en una sola cita. Es rápido, no duele y al final pulimos cada diente para dejarlo liso.',
     ],

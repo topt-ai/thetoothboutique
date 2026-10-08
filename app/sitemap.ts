@@ -2,7 +2,7 @@ import type { MetadataRoute } from 'next';
 import { SITE } from '@/lib/site';
 
 // Fecha del último cambio de contenido. Actualizar al publicar cambios de copy o schema.
-const LAST_CONTENT_UPDATE = new Date('2026-09-16');
+const LAST_CONTENT_UPDATE = new Date('2026-10-08');
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

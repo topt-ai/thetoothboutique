@@ -33,7 +33,7 @@ export const homeFaqs: FAQ[] = [
   },
   {
     question: '¿Dónde está ubicada The Tooth Boutique?',
-    answer: 'Estamos en Century Tower, Zona Rosa, San Salvador.',
+    answer: `Estamos en ${SITE.address.full}.`,
   },
   {
     question: '¿Cuánto cuesta la primera consulta o evaluación en The Tooth Boutique?',
