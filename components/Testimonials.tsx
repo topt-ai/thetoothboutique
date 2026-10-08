@@ -1,3 +1,6 @@
+import { REVIEWS } from '@/lib/schema';
+import { ArrowRight } from 'lucide-react';
+import { SITE } from '@/lib/site';
 
 const Card = ({ name, text, image }: { name: string; text: string; image?: string }) => (
   <div className="bg-white rounded-[16px] p-6 shadow-[0_2px_20px_rgba(15,76,92,0.06)] border border-dark/5 mb-6">
@@ -28,53 +31,7 @@ const Card = ({ name, text, image }: { name: string; text: string; image?: strin
 );
 
 export default function Testimonials() {
-  const testimonials = [
-    {
-      name: 'Katherine P.',
-      text: 'Increíble el cambio que he visto en tan poco tiempo con usted, la mejor sin duda',
-      image: '/katherine-p-testimonio-paciente.webp',
-    },
-    {
-      name: 'Jose N.',
-      text: 'Me gusto mucho la atención personalizada que prestan, y me gustaron mucho las instalaciones, ya que tiene equipos muy modernos. Es una clínica 5 estrellas',
-      image: '/jose-n-testimonio-paciente.webp',
-    },
-    {
-      name: 'Isai N.',
-      text: 'Super recomendado. Disfruté mucho mi tratamiento, tuve resultados muy satisfactorios. El tratamiento que en otros lugares me decían que se tardaría entre 2 años y medio o 3, salió en solo un año y medio con ella. Realmente fue una de las mejores decisiones de mi vida.',
-      image: '/isai-n-testimonio-paciente.webp',
-    },
-    {
-      name: 'Meybel C.',
-      text: 'Encantada con los resultados',
-      image: '/meybel-c-testimonio-paciente.webp',
-    },
-    {
-      name: 'Diego C.',
-      text: 'Un lugar muy bonito para la atención de los clientes, está a la vanguardia de la tecnología',
-      image: '/diego-c-testimonio-paciente.webp',
-    },
-    {
-      name: 'Geovanny A.',
-      text: 'Un lugar muy bonito para la atención de los clientes, esta a la vanguardia de la tecnología',
-      image: '/geovanny-a-testimonio-paciente.webp',
-    },
-    {
-      name: 'Carlos H.',
-      text: 'Excelente servicio, muy profesionales en todo momento.',
-      image: '/carlos-h-testimonio-paciente.webp',
-    },
-    {
-      name: 'Eduardo B.',
-      text: 'Muy buena atención y resultados increíbles.',
-      image: '/eduardo-b-testimonio-paciente.webp',
-    },
-    {
-      name: 'Shamby T.',
-      text: 'La mejor clínica de ortodoncia de todo sivar!!',
-      image: '/shamby-t-testimonio-paciente.webp',
-    },
-  ];
+  const testimonials = REVIEWS;
 
   // Distribute into 3 columns
   const col1 = [...testimonials.slice(0, 3), ...testimonials.slice(0, 3)];
@@ -120,6 +77,21 @@ export default function Testimonials() {
             </div>
           </div>
         </div>
+      </div>
+
+      <div className="max-w-[1200px] mx-auto mt-12 flex flex-col items-center gap-2 text-center">
+        <p className="font-body text-[15px] text-text">
+          <span className="text-gold">★★★★★</span> {SITE.reviews.rating} · {SITE.reviews.count} reseñas en Google
+        </p>
+        <a
+          href={SITE.googleReviewsUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group inline-flex items-center gap-2 font-body font-medium text-[15px] text-accent hover:text-text transition-colors"
+        >
+          Mira todas nuestras reseñas en Google
+          <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
+        </a>
       </div>
 
       <style>{`

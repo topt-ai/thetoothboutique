@@ -5,17 +5,18 @@ import type { Step } from '@/components/shared/ProcessSteps';
 const abs = (path: string) => `${SITE.url}${path}`;
 const joinAnswer = (a: string | string[]) => (Array.isArray(a) ? a.join(' ') : a);
 
-// Reseñas visibles en la sección de testimonios de la home.
+// Reseñas visibles en la sección de testimonios (home y página de la doctora). Texto tal cual
+// aparece en Google; nombre completo como lo publicó cada paciente.
 export const REVIEWS = [
-  { name: 'Katherine P.', text: 'Increíble el cambio que he visto en tan poco tiempo con usted, la mejor sin duda' },
-  { name: 'Jose N.', text: 'Me gusto mucho la atención personalizada que prestan, y me gustaron mucho las instalaciones, ya que tiene equipos muy modernos. Es una clínica 5 estrellas' },
-  { name: 'Isai N.', text: 'Super recomendado. Disfruté mucho mi tratamiento, tuve resultados muy satisfactorios. El tratamiento que en otros lugares me decían que se tardaría entre 2 años y medio o 3, salió en solo un año y medio con ella. Realmente fue una de las mejores decisiones de mi vida.' },
-  { name: 'Meybel C.', text: 'Encantada con los resultados' },
-  { name: 'Diego C.', text: 'Un lugar muy bonito para la atención de los clientes, está a la vanguardia de la tecnología' },
-  { name: 'Geovanny A.', text: 'Un lugar muy bonito para la atención de los clientes, esta a la vanguardia de la tecnología' },
-  { name: 'Carlos H.', text: 'Excelente servicio, muy profesionales en todo momento.' },
-  { name: 'Eduardo B.', text: 'Muy buena atención y resultados increíbles.' },
-  { name: 'Shamby T.', text: 'La mejor clínica de ortodoncia de todo sivar!!' },
+  { name: 'Katherine P.', text: 'Increíble el cambio que he visto en tan poco tiempo con usted, la mejor sin duda', image: '/katherine-p-testimonio-paciente.webp' },
+  { name: 'Jose David Nerio', text: 'Me gusto mucho la atención personalizada que prestan, y me gustaron mucho las instalaciones, ya que tiene equipos muy modernos. Es una clínica 5 estrellas', image: '/jose-n-testimonio-paciente.webp' },
+  { name: 'Isai Nerio', text: 'Super recomendado !!! Disfrute mucho mi tratamiento, tuve resultados muy satisfactorios; el tratamiento que en otros lugares me decían que se tardaría entre 2 años y medio o 3 aproximadamente, salió en solo un año y medio con ella, realmente fue una de las mejores decisiones de mi vida. Quiero resaltar que el lugar es muy moderno, cómodo y aseado, además, la atención de la doctora muy profesional y jovial que hace que tengas una muy buena experiencia en cada cita. Les prometo que no se arrepentirán!!!.', image: '/isai-n-testimonio-paciente.webp' },
+  { name: 'Meybel C.', text: 'Encantada con los resultados', image: '/meybel-c-testimonio-paciente.webp' },
+  { name: 'Diego Alexander Carranza', text: 'La mejor clínica que existe, la atención fue muy buena y cómoda, la clínica siempre se mantiene ordenada y limpia, sintiéndote comodo siempre y lo mejor es que ponen muy buena música', image: '/diego-c-testimonio-paciente.webp' },
+  { name: 'Douglas Geovanny Arévalo Meléndez', text: 'Un lugar muy bonito para la atención de los clientes, esta a la banguardia de la tecnología, cuenta con personal muy amable y profesional. Totalmente satisfecho de la atención. 100% lo recomiendo', image: '/geovanny-a-testimonio-paciente.webp' },
+  { name: 'Carlos Esau Hernández Carranza', text: 'Ha sido una de las mejores experiencias en cuanto a la atención y la calidez humana, desde las instalaciones, la tecnología y sobre todo el sistema de calidad, les doy un 100, la Dra. Melissa y su staff desde el inicio buscaron alternativas particulares a mi caso; resaltar que sus servicios también están al alcance de todo tipo de bolsillos pero sin afectar la buena atención, finalmente no quiero dejar de mencionar el buen lazo que el equipo de tooth boutique forma con sus pacientes desde el respeto y el profesionalismo, Gracias por ayudarme a tener una mejor sonrisa.', image: '/carlos-h-testimonio-paciente.webp' },
+  { name: 'Eduardo B.', text: 'Muy buena atención y resultados increíbles.', image: '/eduardo-b-testimonio-paciente.webp' },
+  { name: 'Shamby Torres', text: 'La mejor clínica de ortodoncia de todo sivar!!', image: '/shamby-t-testimonio-paciente.webp' },
 ];
 
 const address = {
@@ -43,7 +44,7 @@ const offerCatalog = {
       '@type': 'OfferCatalog',
       name: 'Invisalign: ortodoncia invisible',
       itemListElement: [
-        procedure('Invisalign', 'Alineadores transparentes Invisalign con escaneo iTero 3D. Invisalign Doctor Provider. Tratamiento promedio de 12 a 18 meses.'),
+        procedure('Invisalign', 'Alineadores transparentes Invisalign con escaneo iTero 3D. Invisalign Doctor Provider. Tratamiento aproximado de 18 a 24 meses, según el caso.'),
         procedure('Ortodoncia para Adultos', 'Tratamientos de ortodoncia para adultos y profesionales con opciones discretas como Invisalign y brackets cerámicos.'),
       ],
     },
@@ -123,7 +124,7 @@ export function clinicNode() {
       { '@type': 'OpeningHoursSpecification', dayOfWeek: 'Saturday', opens: '09:00', closes: '13:00' },
     ],
     hasOfferCatalog: offerCatalog,
-    aggregateRating: { '@type': 'AggregateRating', ratingValue: '5.0', reviewCount: '134', bestRating: '5', worstRating: '1' },
+    aggregateRating: { '@type': 'AggregateRating', ratingValue: SITE.reviews.rating, reviewCount: String(SITE.reviews.count), bestRating: '5', worstRating: '1' },
     review: REVIEWS.map((r) => ({
       '@type': 'Review',
       author: { '@type': 'Person', name: r.name },

@@ -28,6 +28,10 @@ export const SITE = {
   wazeUrl:
     'https://ul.waze.com/ul?place=ChIJx2ygEgAxY48RnHlQz5Fv2gI&ll=13.69125810%2C-89.23737730&navigate=yes',
   reviewUrl: 'https://review.thetoothboutique.com',
+  // Calificación y total de reseñas del perfil de Google. Actualizar cuando cambie el total.
+  reviews: { rating: '5.0', count: 138 },
+  // Abre directamente la lista de reseñas del perfil de Google.
+  googleReviewsUrl: 'https://search.google.com/local/reviews?placeid=ChIJx2ygEgAxY48RnHlQz5Fv2gI',
   social: {
     instagram: 'https://www.instagram.com/thetoothboutique/',
     facebook: 'https://www.facebook.com/thetoothboutique',
