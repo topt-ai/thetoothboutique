@@ -9,8 +9,8 @@ export const SITE = {
   email: 'hola@thetoothboutique.com',
   address: {
     // Igual al perfil de Google, letra por letra. street + locality = full.
-    street: 'Century Tower, Locales 2A y 2B, Bulevar del Hipódromo #293, Colonia San Benito',
-    full: 'Century Tower, Locales 2A y 2B, Bulevar del Hipódromo #293, Colonia San Benito, San Salvador',
+    street: 'Bulevar del Hipódromo #293, Century Tower, Locales 2A y 2B, Colonia San Benito',
+    full: 'Bulevar del Hipódromo #293, Century Tower, Locales 2A y 2B, Colonia San Benito, San Salvador',
     locality: 'San Salvador',
     region: 'San Salvador',
     postalCode: '1101',
