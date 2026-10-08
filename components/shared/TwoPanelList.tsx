@@ -34,7 +34,7 @@ export default function TwoPanelList({ id, eyebrow, titleLine1, titleLine2, intr
       <div className="max-w-7xl mx-auto">
         <div className="mb-16">
           <span className="font-mono text-[11px] text-accent tracking-[0.12em] uppercase mb-6 block">{eyebrow}</span>
-          <h2 className="font-display font-bold text-[clamp(40px,4vw,64px)] text-text leading-[1.1] mb-6">
+          <h2 className="font-display font-bold text-[clamp(30px,4vw,64px)] text-text leading-[1.1] mb-6">
             {titleLine1}
             {titleLine2 && (
               <>

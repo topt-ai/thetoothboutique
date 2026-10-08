@@ -113,6 +113,16 @@ html.lenis, html.lenis body {
 }
 
 /* Dark variant for buttons on dark backgrounds */
+/* En celular los heroes ponen la foto detrás del texto: el vidrio casi transparente
+   dejaba el texto oscuro sobre fondo oscuro. Ahí el botón va en cian sólido. */
+@media (max-width: 767px) {
+  .btn-glass.btn-on-photo {
+    background: rgba(34,211,238,0.92);
+    border-color: rgba(255,255,255,0.5);
+    color: #0F4C5C;
+  }
+}
+
 .btn-glass-light {
   position: relative;
   background: linear-gradient(135deg, rgba(255,255,255,0.22) 0%, rgba(255,255,255,0.10) 100%);

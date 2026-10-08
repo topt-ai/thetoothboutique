@@ -45,7 +45,7 @@ export default function ProcessSteps({ id = 'proceso', eyebrow = '// El proceso'
       <div className="max-w-7xl mx-auto">
         <div className="mb-20">
           <span className="font-mono text-[11px] text-accent tracking-[0.12em] uppercase mb-6 block">{eyebrow}</span>
-          <h2 className="font-display font-bold text-[clamp(40px,4vw,64px)] text-text leading-[1.1]">
+          <h2 className="font-display font-bold text-[clamp(30px,4vw,64px)] text-text leading-[1.1]">
             {titleLine1}
             {titleLine2 && (
               <>

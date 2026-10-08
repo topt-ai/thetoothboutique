@@ -89,7 +89,7 @@ export default function Testimonials() {
           rel="noopener noreferrer"
           className="group inline-flex items-center gap-2 font-body font-medium text-[15px] text-accent hover:text-text transition-colors"
         >
-          Mira todas nuestras reseñas en Google
+          Ver todas las reseñas en Google
           <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
         </a>
       </div>

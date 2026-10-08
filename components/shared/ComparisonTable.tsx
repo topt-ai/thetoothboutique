@@ -27,7 +27,24 @@ export default function ComparisonTable({ id, eyebrow, title, intro, columns, ro
         <h2 className={`font-display font-bold text-[clamp(32px,3.5vw,52px)] ${heading} leading-[1.1] mb-6`}>{title}</h2>
         {intro && <p className={`font-body font-light text-[17px] ${body} max-w-[640px] leading-[1.7] mb-12`}>{intro}</p>}
 
-        <div className={`rounded-[20px] border ${card} overflow-x-auto`}>
+        {/* Celular: una tarjeta por criterio con todas las opciones, sin scroll lateral escondido. */}
+        <div className="md:hidden flex flex-col gap-4">
+          {rows.map((row) => (
+            <div key={row.label} className={`rounded-[20px] border ${card} p-6`}>
+              <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-accent mb-4">{row.label}</p>
+              <dl className="flex flex-col gap-4">
+                {columns.map((c, i) => (
+                  <div key={c}>
+                    <dt className={`font-display font-semibold text-[15px] ${heading} mb-1`}>{c}</dt>
+                    <dd className={`font-body font-light text-[14px] ${body} leading-[1.6]`}>{row.values[i]}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
+          ))}
+        </div>
+
+        <div className={`hidden md:block rounded-[20px] border ${card} overflow-x-auto`}>
           <table className="w-full min-w-[640px] border-collapse text-left">
             <thead>
               <tr>

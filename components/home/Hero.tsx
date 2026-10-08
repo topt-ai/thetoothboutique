@@ -97,7 +97,7 @@ export default function Hero() {
             href="https://wa.me/50379056000"
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-glass inline-flex items-center justify-center font-body font-semibold text-[15px] px-9 py-4 rounded-full"
+            className="btn-glass btn-on-photo inline-flex items-center justify-center font-body font-semibold text-[15px] px-9 py-4 rounded-full"
           >
             Agenda tu cita por WhatsApp
           </a>

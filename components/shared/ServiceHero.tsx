@@ -86,7 +86,7 @@ export default function ServiceHero({
             href={SITE.whatsapp}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-glass inline-flex items-center justify-center font-body font-semibold text-[15px] px-9 py-4 rounded-full"
+            className="btn-glass btn-on-photo inline-flex items-center justify-center font-body font-semibold text-[15px] px-9 py-4 rounded-full"
           >
             {cta}
           </a>

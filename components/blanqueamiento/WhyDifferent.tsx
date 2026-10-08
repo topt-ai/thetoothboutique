@@ -38,7 +38,7 @@ export default function WhyDifferent() {
           <span className="blanq-diff-element font-mono text-[11px] text-accent tracking-[0.12em] uppercase mb-6 block">
             // Por qué es diferente
           </span>
-          <h2 className="blanq-diff-element font-display font-bold text-[clamp(40px,4vw,64px)] text-text leading-[1.1] mb-6">
+          <h2 className="blanq-diff-element font-display font-bold text-[clamp(30px,4vw,64px)] text-text leading-[1.1] mb-6">
             No es el blanqueamiento<br />
             <span className="italic font-normal">que ya conoces.</span>
           </h2>
