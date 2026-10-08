@@ -6,6 +6,7 @@ import TwoPanelList from '@/components/shared/TwoPanelList';
 import ProcessSteps from '@/components/shared/ProcessSteps';
 import StatementStrip from '@/components/shared/StatementStrip';
 import LaserAddon from '@/components/shared/LaserAddon';
+import RetainerPrinting from '@/components/shared/RetainerPrinting';
 import DoctorMini from '@/components/shared/DoctorMini';
 import FAQAccordion from '@/components/shared/FAQAccordion';
 import RelatedServices from '@/components/shared/RelatedServices';
@@ -30,7 +31,7 @@ const service = serviceNode({
   description: m.serviceDescription,
   image: m.image,
   howPerformed: 'Serie de alineadores transparentes hechos a medida a partir de un escaneo iTero 3D, que se cambian cada una a dos semanas y se usan de 20 a 22 horas al día. Controles cada 4 semanas.',
-  followup: 'Retenedores fijos o removibles al terminar el tratamiento para mantener el resultado.',
+  followup: 'Retenedores fijos o removibles al terminar el tratamiento para mantener el resultado. Los removibles se imprimen en 3D en la clínica.',
 });
 
 const jsonLd = graph([
@@ -73,6 +74,7 @@ export default function InvisalignPage() {
         right={invisalignCases.right}
         footnote={invisalignCases.footnote}
       />
+      <RetainerPrinting />
       <LaserAddon />
       <StatementStrip line1="La mayoría de clínicas te dicen que tardará 5 años o más." line2="Con nosotros, terminas antes." />
       <DoctorMini {...invisalignDoctor} />

@@ -52,6 +52,10 @@ export const homeFaqs: FAQ[] = [
     answer: 'Sí. Se recomienda una limpieza dental cada 4 a 6 meses, ya sea que tengas tratamiento de brackets o Invisalign, para mantener las encías sanas y los dientes limpios durante la ortodoncia.',
   },
   {
+    question: '¿Hacen los retenedores en la clínica?',
+    answer: 'Sí. Tenemos impresora 3D en la clínica y fabricamos los retenedores transparentes con el escaneo 3D de tu sonrisa, sin mandarlos a un laboratorio externo. Por eso la entrega es más rápida y, si tu caso lo permite, es el mismo día. Tu escaneo queda guardado, así que si necesitas uno nuevo no empezamos de cero.',
+  },
+  {
     question: '¿Qué es el láser de fotobiomodulación y cuándo se usa?',
     answer: 'Es un complemento opcional que puedes agregar a tu tratamiento de Invisalign o brackets. Se aplica en las citas de control, ayuda a acelerar el tratamiento y a reducir el dolor después de cada ajuste. Tú decides si lo incluyes en tu plan.',
   },

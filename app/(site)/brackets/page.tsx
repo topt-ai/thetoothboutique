@@ -7,6 +7,7 @@ import ProcessSteps from '@/components/shared/ProcessSteps';
 import TwoPanelList from '@/components/shared/TwoPanelList';
 import StatementStrip from '@/components/shared/StatementStrip';
 import LaserAddon from '@/components/shared/LaserAddon';
+import RetainerPrinting from '@/components/shared/RetainerPrinting';
 import DoctorMini from '@/components/shared/DoctorMini';
 import FAQAccordion from '@/components/shared/FAQAccordion';
 import RelatedServices from '@/components/shared/RelatedServices';
@@ -31,7 +32,7 @@ const service = serviceNode({
   description: m.serviceDescription,
   image: m.image,
   howPerformed: 'Brackets metálicos, cerámicos o autoligados adheridos al esmalte y conectados con un alambre que aplica fuerzas controladas. Colocación de 60 a 90 minutos y controles cada 4 semanas.',
-  followup: 'Retiro en una sola cita y fase de retención con retenedores fijos o removibles.',
+  followup: 'Retiro en una sola cita y fase de retención con retenedores fijos o removibles. Los removibles se imprimen en 3D en la clínica.',
 });
 
 const jsonLd = graph([
@@ -70,11 +71,12 @@ export default function BracketsPage() {
         eyebrow="// Cuidados y alimentación"
         titleLine1="Qué comer"
         titleLine2="con brackets"
-        intro="Nada está prohibido. Solo hay que partir algunas cosas antes y cuidar la higiene."
+        intro="Hay alimentos que conviene evitar para no despegar un bracket. Otros los puedes seguir comiendo, solo partidos en trozos."
         left={bracketsCare.left}
         right={bracketsCare.right}
         footnote={bracketsCare.footnote}
       />
+      <RetainerPrinting />
       <LaserAddon />
       <StatementStrip line1="En otros lugares te dicen que tardará 5 años o más." line2="Aquí terminamos antes." />
       <DoctorMini {...bracketsDoctor} />

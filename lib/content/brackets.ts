@@ -27,11 +27,11 @@ export const bracketsHero = {
 };
 
 export const bracketsSteps: Step[] = [
-  { title: 'Consulta y evaluación', body: 'La doctora examina tu mordida, hace el escaneo 3D y pide las radiografías que hagan falta. Te explica las tres opciones, los tiempos y la inversión.' },
+  { title: 'Consulta y evaluación', body: 'La doctora examina tu mordida, hace el escaneo 3D y pide las radiografías que hagan falta. Te explica las opciones, los tiempos y la inversión.' },
   { title: 'Colocación de brackets', body: 'Cita de 60 a 90 minutos, sin dolor. Limpiamos el esmalte, pegamos cada bracket en su posición y conectamos el primer alambre, delgado y flexible.' },
   { title: 'Controles cada 4 semanas', body: 'Citas de 20 a 40 minutos, sin importar el tipo de bracket. La doctora cambia el alambre, ajusta fuerzas y revisa el avance.' },
   { title: 'Seguimiento del progreso', body: 'Cambios visibles en los primeros 6 meses. Si un bracket se despega, nos llamas, te damos instrucciones y lo reparamos en una cita corta.' },
-  { title: 'Retiro y retención', body: 'Retiramos los brackets en una sola cita y pulimos cada diente. Empieza la fase de retenedores, que protege el resultado.' },
+  { title: 'Retiro y retención', body: 'Retiramos los brackets en una sola cita y pulimos cada diente. Empieza la fase de retenedores, que protege el resultado. Los transparentes los imprimimos en 3D aquí en la clínica.' },
 ];
 
 export const bracketsComparison = {
@@ -49,14 +49,14 @@ export const bracketsComparison = {
 
 export const bracketsCare = {
   left: {
-    title: 'Mejor evitar o partir antes',
+    title: 'Mejor evitar',
     tone: 'negative' as const,
-    items: ['Hielo, hueso de aceituna, nueces enteras', 'Caramelos masticables y chicle', 'Manzana entera o mazorca mordida de frente'],
+    items: ['Hielo, hueso de aceituna y nueces enteras', 'Caramelos masticables y chicle', 'Morder de frente cosas duras, como una manzana entera o una mazorca'],
   },
   right: {
-    title: 'Sigue en el menú',
+    title: 'Sí puedes comer',
     tone: 'positive' as const,
-    items: ['Pizza, pasta, arroz y carne', 'Frutas partidas en trozos', 'Prácticamente todo lo que comías antes'],
+    items: ['Pizza, pasta, arroz y carne', 'Frutas y verduras partidas en trozos', 'Manzana en trozos y elote desgranado'],
   },
   footnote: 'La rutina diaria: cepillado después de cada comida, hilo dental para ortodoncia y enjuague con flúor. Te enseñamos la técnica el día de la colocación y te entregamos un kit con todo lo necesario, incluida cera de ortodoncia por si un alambre molesta.',
 };
@@ -81,14 +81,14 @@ export const bracketsFaqs: FAQ[] = [
     question: '¿Cuál es la diferencia entre brackets metálicos, cerámicos y autoligados?',
     answer: [
       'Los tres tipos de brackets corrigen los mismos problemas: dientes apiñados, espacios, mordida desalineada y rotaciones. La diferencia está en la apariencia, la tecnología detrás del sistema y, en algunos casos, en el tiempo total de tratamiento.',
-      'Los metálicos son los más conocidos. Son piezas metálicas que se pegan al diente y se conectan con un alambre que aplica fuerzas controladas. Son los más resistentes, los más económicos y los que tienen el historial clínico más largo. Los cerámicos funcionan exactamente igual pero las piezas son del color del diente, casi imperceptibles a un metro de distancia. Cuestan un poco más pero son la opción favorita de pacientes adultos en San Salvador que prefieren algo discreto sin pasarse a Invisalign.',
+      'Los metálicos son los más conocidos. Son piezas metálicas que se pegan al diente y se conectan con un alambre que aplica fuerzas controladas. Son los más resistentes, los más económicos y los que tienen el historial clínico más largo. Los cerámicos funcionan exactamente igual pero las piezas son del color del diente, casi imperceptibles a un metro de distancia. Cuestan un poco más y suelen elegirlos quienes quieren algo discreto sin pasarse a Invisalign.',
       'Los autoligados no usan las ligas que sostienen el alambre. El bracket mismo lo sujeta. Eso reduce la fricción, permite movimientos más eficientes y suele acortar el tratamiento. Además son más fáciles de mantener limpios porque no se acumula placa en las ligas.',
     ],
   },
   {
     question: '¿Cómo es el proceso desde la primera cita hasta el retiro?',
     answer: [
-      'Todo empieza con una consulta de evaluación en The Tooth Boutique, Century Tower, Zona Rosa, San Salvador. La Dra. Melissa Reneé examina tu mordida, hace un escaneo 3D y, si es necesario, solicita radiografías adicionales para ver hueso y raíces. Con esa información construye un plan de tratamiento detallado y te explica las tres opciones de brackets, los tiempos estimados y la inversión.',
+      'Todo empieza con una consulta de evaluación en The Tooth Boutique, Century Tower, Zona Rosa, San Salvador. La Dra. Melissa Reneé examina tu mordida, hace un escaneo 3D y, si es necesario, solicita radiografías adicionales para ver hueso y raíces. Con esa información construye un plan de tratamiento detallado y te explica las opciones de brackets, los tiempos estimados y la inversión.',
       'El día de la colocación es indoloro. Limpiamos el esmalte, aplicamos un adhesivo dental y colocamos cada bracket en una posición específica que la doctora calcula con base en tu plan. Después se conecta el primer alambre, que es delgado y flexible para que el cambio inicial sea suave. La cita dura entre 60 y 90 minutos y sales listo para retomar tu día.',
       'A partir de ahí vienes a controles aproximadamente cada 4 semanas, sin importar el tipo de bracket. En cada visita la doctora cambia el alambre, ajusta fuerzas y revisa el avance. Cuando los dientes llegan a su posición final, retiramos los brackets en una sola cita. Es rápido, no duele y al final pulimos cada diente para dejarlo liso.',
     ],
@@ -96,8 +96,8 @@ export const bracketsFaqs: FAQ[] = [
   {
     question: '¿Qué puedo comer con brackets?',
     answer: [
-      'Puedes comer la mayoría de alimentos. La regla principal es simple: cuidar la higiene y evitar lo que pueda romper o despegar un bracket.',
-      'Evita los muy duros (hielo, hueso de aceituna, nueces enteras), los muy pegajosos (caramelos masticables, chicles) y los que muerden con fuerza frontal (manzana entera, mazorca). No están prohibidos, solo hay que partirlos antes y comerlos con muelas. La pizza, la pasta, la carne, el arroz, las frutas y prácticamente todo lo que comías antes sigue en el menú. Te damos la lista completa de recomendaciones desde el primer día.',
+      'Puedes comer la mayoría de alimentos, pero hay algunos que conviene evitar porque pueden romper o despegar un bracket.',
+      'Evita los muy duros (hielo, hueso de aceituna, nueces enteras) y los muy pegajosos (caramelos masticables, chicle). Las cosas que se muerden de frente, como una manzana entera o una mazorca, es mejor partirlas en trozos o desgranarlas y comerlas con las muelas. La pizza, la pasta, la carne, el arroz y las frutas en trozos siguen en el menú. Te damos la lista completa de recomendaciones desde el primer día.',
     ],
   },
   {
@@ -136,7 +136,7 @@ export const bracketsFaqs: FAQ[] = [
     question: '¿Qué pasa después de retirar los brackets?',
     answer: [
       'El día que te retiramos los brackets no termina el tratamiento, empieza una fase nueva: la retención. Los dientes recién posicionados tienen tendencia natural a regresar a su lugar original durante los primeros dos años. Por eso usar retenedores es lo que asegura que la inversión y el tiempo dedicado se mantengan.',
-      'Hay dos tipos principales: retenedores fijos, que son un alambre delgado pegado por dentro de los dientes inferiores y a veces superiores; y retenedores removibles, transparentes, que se usan principalmente de noche. La mayoría de nuestros pacientes terminan con una combinación de los dos.',
+      'Hay dos tipos principales: retenedores fijos, que son un alambre delgado pegado por dentro de los dientes inferiores y a veces superiores; y retenedores removibles, transparentes, que se usan principalmente de noche. La mayoría de nuestros pacientes terminan con una combinación de los dos. Los removibles los imprimimos en 3D en la clínica con tu escaneo, así que te los entregamos más rápido, muchas veces el mismo día.',
       'El compromiso con los retenedores nocturnos es de largo plazo: pasados los dos años, puedes reducir el uso a 2 o 3 veces por semana en la noche, pero no lo abandones. Esa pequeña costumbre es lo que mantiene tu sonrisa alineada para siempre.',
     ],
   },

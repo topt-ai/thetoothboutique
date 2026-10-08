@@ -81,7 +81,7 @@ const offerCatalog = {
           priceCurrency: 'USD',
           itemOffered: { '@type': 'MedicalProcedure', name: 'Radiografías Dentales', description: 'Radiografía panorámica, cefalométrica y 3D tomadas en la misma clínica. Costo por radiografía.' },
         },
-        procedure('Retenedores', 'Retenedores fijos y removibles para mantener la posición de los dientes después del tratamiento de ortodoncia.'),
+        procedure('Retenedores', 'Retenedores fijos y removibles para mantener la posición de los dientes después del tratamiento de ortodoncia. Los removibles se imprimen en 3D en la clínica a partir del escaneo del paciente, con entrega más rápida y muchas veces el mismo día.'),
         procedure('Láser de fotobiomodulación (complemento opcional)', 'Complemento opcional al tratamiento de Invisalign o brackets, aplicado en las citas de control. Ayuda a acelerar el tratamiento y a reducir el dolor después de cada ajuste. El paciente decide si lo incluye en su plan.'),
       ],
     },

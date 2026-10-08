@@ -132,6 +132,10 @@ export const invisalignFaqs: FAQ[] = [
     answer: 'Solo agua. Los alineadores deben retirarse para comer y para tomar cualquier otra bebida (café, té, refrescos, jugos). Tomar líquidos calientes con los alineadores puestos puede deformarlos, y los líquidos con color o azúcar pueden mancharlos o causar caries. Después de comer, te cepillas y vuelves a colocar los alineadores.',
   },
   {
+    question: '¿Qué pasa cuando termino Invisalign?',
+    answer: 'Empiezas la fase de retención. Los retenedores mantienen los dientes en su nueva posición, sobre todo durante los primeros dos años. Los transparentes los imprimimos en 3D aquí en la clínica con tu escaneo, así que te los entregamos más rápido, muchas veces el mismo día.',
+  },
+  {
     question: '¿Se puede combinar Invisalign con el láser de fotobiomodulación?',
     answer: 'Sí. Es un complemento opcional que puedes agregar a tu plan. Se aplica en las citas de control, ayuda a acelerar el tratamiento y a reducir el dolor de cada cambio de alineador. Tú decides si lo incluyes.',
   },

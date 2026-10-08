@@ -31,7 +31,7 @@ export const doctoraApproach = [
   },
   {
     title: 'Tecnología de punta',
-    body: 'Un centro moderno con la mejor tecnología para planificar y transformar tu sonrisa: escaneo 3D, planificación digital y equipos que hacen el tratamiento más preciso y más corto.',
+    body: 'Un centro moderno con la mejor tecnología para planificar y transformar tu sonrisa: escaneo 3D, impresión 3D, planificación digital y equipos que hacen el tratamiento más preciso y más corto.',
   },
 ];
 

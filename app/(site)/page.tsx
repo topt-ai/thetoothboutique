@@ -5,6 +5,7 @@ import Differentiators from '@/components/home/Differentiators';
 import Services from '@/components/home/Services';
 import FirstVisit from '@/components/home/FirstVisit';
 import LaserAddon from '@/components/shared/LaserAddon';
+import RetainerPrinting from '@/components/shared/RetainerPrinting';
 import DraMelissa from '@/components/home/DraMelissa';
 import VideoSection from '@/components/VideoSection';
 import Testimonials from '@/components/Testimonials';
@@ -41,6 +42,7 @@ export default function HomePage() {
       <Differentiators />
       <Services />
       <FirstVisit />
+      <RetainerPrinting bg="surface" />
       <LaserAddon />
       <DraMelissa />
       <VideoSection />
