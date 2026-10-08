@@ -45,12 +45,12 @@ export default function DoctoraPage() {
         secondary={{ label: 'Conocer su formación', href: '#formacion' }}
         image={SITE.images.doctor}
         imageAlt="Dra. Melissa Reneé, ortodoncista en The Tooth Boutique, San Salvador"
-        imagePosition="center 20%"
+        imagePosition="right 20%"
       />
 
       {/* Bio */}
       <section id="formacion" className="bg-bg py-[120px] px-8 md:px-[8%]">
-        <div className="max-w-[1400px] mx-auto flex flex-col md:flex-row gap-16 md:gap-[8%]">
+        <div className="max-w-[1400px] mx-auto flex flex-col md:flex-row md:items-center gap-16 md:gap-[8%]">
           <div className="w-full md:w-[55%]">
             <span className="font-mono text-[11px] text-accent tracking-[0.12em] uppercase mb-6 block">// Formación y trayectoria</span>
             <h2 className="font-display font-bold text-[clamp(36px,4vw,56px)] text-text leading-[1.1] mb-10">

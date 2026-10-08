@@ -57,7 +57,7 @@ export const SITE = {
   ],
   images: {
     hero: '/main tooth.webp',
-    doctor: '/dra-melissa-renee-ortodoncista-san-salvador.webp',
+    doctor: '/dra-melissa-renee-ortodoncista-the-tooth-boutique.webp',
     logo: '/tooth-logo-v2.webp',
     og: '/main%20tooth.webp',
   },
