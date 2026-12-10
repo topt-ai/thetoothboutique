@@ -13,7 +13,7 @@ import CTABanner from '@/components/shared/CTABanner';
 import JsonLd from '@/components/JsonLd';
 import { SITE } from '@/lib/site';
 import { blanqueamientoMeta as m, blanqueamientoHero, blanqueamientoSteps, blanqueamientoCandidates, blanqueamientoAftercare, blanqueamientoDoctor, blanqueamientoFaqs } from '@/lib/content/blanqueamiento';
-import { graph, clinicRef, doctorNode, webPageNode, serviceNode, faqNode, howToNode, breadcrumbNode } from '@/lib/schema';
+import { graph, clinicRef, doctorNode, webPageNode, serviceNode, offeredServiceNode, faqNode, howToNode, breadcrumbNode } from '@/lib/schema';
 
 export const metadata: Metadata = {
   title: m.title,
@@ -38,6 +38,7 @@ const jsonLd = graph([
   doctorNode(),
   webPageNode({ path: m.path, name: m.title, description: m.description, about: { '@id': service['@id'] } }),
   service,
+  offeredServiceNode({ path: m.path, name: m.serviceName, description: m.serviceDescription }),
   faqNode(blanqueamientoFaqs),
   howToNode('Proceso de blanqueamiento dental en The Tooth Boutique', 'Cómo funciona el blanqueamiento dental en una sola sesión de 30 minutos.', blanqueamientoSteps),
   breadcrumbNode([{ name: 'Blanqueamiento Dental', path: m.path }]),

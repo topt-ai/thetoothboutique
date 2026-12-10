@@ -226,6 +226,8 @@ export function howToNode(name: string, description: string, steps: Step[]) {
 
 type ServiceArgs = { path: string; name: string; description: string; image?: string; howPerformed?: string; followup?: string };
 
+// El tratamiento como procedimiento médico: solo campos que MedicalProcedure admite.
+// Quién lo ofrece, dónde y a qué precio va en offeredServiceNode.
 export function serviceNode({ path, name, description, image, howPerformed, followup }: ServiceArgs) {
   return {
     '@type': 'MedicalProcedure',
@@ -237,6 +239,19 @@ export function serviceNode({ path, name, description, image, howPerformed, foll
     procedureType: 'https://schema.org/NoninvasiveProcedure',
     howPerformed,
     followup,
+  };
+}
+
+// El tratamiento como servicio de la clínica: proveedor, zonas y precio de la evaluación.
+// category apunta al MedicalProcedure de la misma página.
+export function offeredServiceNode({ path, name, description }: Pick<ServiceArgs, 'path' | 'name' | 'description'>) {
+  return {
+    '@type': 'Service',
+    '@id': `${abs(path)}#offered-service`,
+    name,
+    description,
+    url: abs(path),
+    category: { '@id': `${abs(path)}#service` },
     provider: { '@id': CLINIC_ID },
     areaServed,
     offers: {

@@ -15,7 +15,7 @@ import CTABanner from '@/components/shared/CTABanner';
 import JsonLd from '@/components/JsonLd';
 import { SITE } from '@/lib/site';
 import { bracketsMeta as m, bracketsHero, bracketsSteps, bracketsComparison, bracketsCare, bracketsDoctor, bracketsFaqs } from '@/lib/content/brackets';
-import { graph, clinicRef, doctorNode, webPageNode, serviceNode, faqNode, howToNode, breadcrumbNode } from '@/lib/schema';
+import { graph, clinicRef, doctorNode, webPageNode, serviceNode, offeredServiceNode, faqNode, howToNode, breadcrumbNode } from '@/lib/schema';
 
 export const metadata: Metadata = {
   title: m.title,
@@ -40,6 +40,7 @@ const jsonLd = graph([
   doctorNode(),
   webPageNode({ path: m.path, name: m.title, description: m.description, about: { '@id': service['@id'] } }),
   service,
+  offeredServiceNode({ path: m.path, name: m.serviceName, description: m.serviceDescription }),
   faqNode(bracketsFaqs),
   howToNode('Proceso de tratamiento con Brackets en The Tooth Boutique', 'Cómo es el proceso de tratamiento con brackets, desde la consulta inicial hasta el retiro y la retención.', bracketsSteps),
   breadcrumbNode([{ name: 'Brackets', path: m.path }]),
