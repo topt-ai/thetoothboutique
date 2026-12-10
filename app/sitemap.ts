@@ -11,5 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE.url}/brackets`, lastModified: LAST_CONTENT_UPDATE, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${SITE.url}/blanqueamiento`, lastModified: LAST_CONTENT_UPDATE, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${SITE.url}/dra-melissa-renee`, lastModified: LAST_CONTENT_UPDATE, changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${SITE.url}/privacidad`, lastModified: new Date('2026-12-10'), changeFrequency: 'yearly', priority: 0.2 },
+    { url: `${SITE.url}/terminos`, lastModified: new Date('2026-12-10'), changeFrequency: 'yearly', priority: 0.2 },
   ];
 }
