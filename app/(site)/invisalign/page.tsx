@@ -14,7 +14,7 @@ import CTABanner from '@/components/shared/CTABanner';
 import JsonLd from '@/components/JsonLd';
 import { SITE } from '@/lib/site';
 import { invisalignMeta as m, invisalignHero, invisalignSteps, invisalignComparison, invisalignCases, invisalignDoctor, invisalignFaqs } from '@/lib/content/invisalign';
-import { graph, clinicRef, doctorNode, webPageNode, serviceNode, faqNode, howToNode, breadcrumbNode } from '@/lib/schema';
+import { graph, clinicRef, doctorNode, webPageNode, serviceNode, offeredServiceNode, faqNode, howToNode, breadcrumbNode } from '@/lib/schema';
 
 export const metadata: Metadata = {
   title: m.title,
@@ -39,6 +39,7 @@ const jsonLd = graph([
   doctorNode(),
   webPageNode({ path: m.path, name: m.title, description: m.description, about: { '@id': service['@id'] } }),
   service,
+  offeredServiceNode({ path: m.path, name: m.serviceName, description: m.serviceDescription }),
   faqNode(invisalignFaqs),
   howToNode('Proceso de tratamiento Invisalign en The Tooth Boutique', 'Cómo es el proceso de tratamiento con Invisalign, desde la consulta inicial hasta los controles cada 4 semanas.', invisalignSteps),
   breadcrumbNode([{ name: 'Invisalign', path: m.path }]),
