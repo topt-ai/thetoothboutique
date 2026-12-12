@@ -26,6 +26,7 @@ export default function Footer() {
             <Link href="/invisalign" className={linkClass}>Invisalign</Link>
             <Link href="/brackets" className={linkClass}>Brackets</Link>
             <Link href="/blanqueamiento" className={linkClass}>Blanqueamiento Dental</Link>
+            <Link href="/limpieza-dental" className={linkClass}>Limpieza Dental</Link>
             <Link href={DOCTOR.path} className={linkClass}>Dra. Melissa Reneé</Link>
             <Link href="/#contacto" className={linkClass}>Ubicación</Link>
             <a href={SITE.reviewUrl} target="_blank" rel="noopener noreferrer" className={linkClass}>Dejar Review</a>
