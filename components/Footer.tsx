@@ -26,6 +26,7 @@ export default function Footer() {
             <Link href="/invisalign" className={linkClass}>Invisalign</Link>
             <Link href="/brackets" className={linkClass}>Brackets</Link>
             <Link href="/blanqueamiento" className={linkClass}>Blanqueamiento Dental</Link>
+            <Link href="/limpieza-dental" className={linkClass}>Limpieza Dental</Link>
             <Link href={DOCTOR.path} className={linkClass}>Dra. Melissa Reneé</Link>
             <Link href="/#contacto" className={linkClass}>Ubicación</Link>
             <a href={SITE.reviewUrl} target="_blank" rel="noopener noreferrer" className={linkClass}>Dejar Review</a>
@@ -47,6 +48,10 @@ export default function Footer() {
           <p className="font-body font-light text-[12px] text-[#FAFAF8]/40">
             © {new Date().getFullYear()} The Tooth Boutique. Todos los derechos reservados.
           </p>
+          <div className="flex items-center gap-5">
+            <Link href="/privacidad" className="font-body font-light text-[12px] text-[#FAFAF8]/40 hover:text-accent transition-colors">Privacidad</Link>
+            <Link href="/terminos" className="font-body font-light text-[12px] text-[#FAFAF8]/40 hover:text-accent transition-colors">Términos</Link>
+          </div>
           <p className="font-body font-light text-[12px] text-[#FAFAF8]/40">
             Creada por <a href="https://www.tommyhq.com/es-sv" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">TommyHQ</a>
           </p>

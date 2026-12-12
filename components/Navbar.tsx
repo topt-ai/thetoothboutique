@@ -10,6 +10,7 @@ const links = [
   { href: '/invisalign', label: 'Invisalign' },
   { href: '/brackets', label: 'Brackets' },
   { href: '/blanqueamiento', label: 'Blanqueamiento' },
+  { href: '/limpieza-dental', label: 'Limpieza' },
   { href: DOCTOR.path, label: 'Dra. Melissa' },
 ];
 

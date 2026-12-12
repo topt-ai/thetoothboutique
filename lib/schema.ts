@@ -62,7 +62,7 @@ const offerCatalog = {
       name: 'Blanqueamiento dental y limpieza profesional',
       itemListElement: [
         procedure('Blanqueamiento Dental', 'Blanqueamiento dental profesional con resultados de 5 a 7 tonos más blanco en una sola sesión de 30 minutos.'),
-        procedure('Profilaxis Dental', `Limpieza dental profesional que elimina placa, sarro y manchas superficiales. Recomendada cada 6 meses, con un costo de $${SITE.prices.profilaxis}.`),
+        procedure('Limpieza Dental con Remoción de Manchas', `Limpieza dental profesional que elimina placa, sarro y manchas de café, té, vino y tabaco en la misma cita. Recomendada cada 6 meses, con un costo de $${SITE.prices.profilaxis} con la remoción de manchas incluida.`),
       ],
     },
     {
@@ -226,6 +226,8 @@ export function howToNode(name: string, description: string, steps: Step[]) {
 
 type ServiceArgs = { path: string; name: string; description: string; image?: string; howPerformed?: string; followup?: string };
 
+// El tratamiento como procedimiento médico: solo campos que MedicalProcedure admite.
+// Quién lo ofrece, dónde y a qué precio va en offeredServiceNode.
 export function serviceNode({ path, name, description, image, howPerformed, followup }: ServiceArgs) {
   return {
     '@type': 'MedicalProcedure',
@@ -237,12 +239,28 @@ export function serviceNode({ path, name, description, image, howPerformed, foll
     procedureType: 'https://schema.org/NoninvasiveProcedure',
     howPerformed,
     followup,
+  };
+}
+
+// El tratamiento como servicio de la clínica: proveedor, zonas y precio de la evaluación.
+// category apunta al MedicalProcedure de la misma página.
+// offer: por defecto la evaluación inicial; un servicio con precio fijo (la limpieza) pasa el suyo.
+export function offeredServiceNode({
+  path, name, description, offer = { name: 'Evaluación inicial de ortodoncia', price: SITE.prices.evaluacion },
+}: Pick<ServiceArgs, 'path' | 'name' | 'description'> & { offer?: { name: string; price: number } }) {
+  return {
+    '@type': 'Service',
+    '@id': `${abs(path)}#offered-service`,
+    name,
+    description,
+    url: abs(path),
+    category: { '@id': `${abs(path)}#service` },
     provider: { '@id': CLINIC_ID },
     areaServed,
     offers: {
       '@type': 'Offer',
-      name: 'Evaluación inicial de ortodoncia',
-      price: String(SITE.prices.evaluacion),
+      name: offer.name,
+      price: String(offer.price),
       priceCurrency: 'USD',
       availability: 'https://schema.org/InStock',
       url: abs(path),

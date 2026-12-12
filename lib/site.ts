@@ -25,12 +25,14 @@ export const SITE = {
   },
   placeId: 'ChIJx2ygEgAxY48RnHlQz5Fv2gI',
   mapUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJx2ygEgAxY48RnHlQz5Fv2gI',
-  mapEmbed: 'https://maps.google.com/maps?q=The+Tooth+Boutique+Century+Tower+San+Salvador&output=embed',
+  // Mapa del propio Perfil de Google (Maps > Compartir > Insertar un mapa): al hacer clic abre el perfil, no un pin suelto.
+  mapEmbed:
+    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3876.44776506943!2d-89.2373975!3d13.691309200000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f63310012a06cc7%3A0x2da6f91cf50799c!2sThe%20Tooth%20Boutique!5e0!3m2!1ses!2ssv!4v1796922694995!5m2!1ses!2ssv',
   wazeUrl:
     'https://ul.waze.com/ul?place=ChIJx2ygEgAxY48RnHlQz5Fv2gI&ll=13.69125810%2C-89.23737730&navigate=yes',
   reviewUrl: 'https://review.thetoothboutique.com',
   // Calificación y total de reseñas del perfil de Google. Actualizar cuando cambie el total.
-  reviews: { rating: '5.0', count: 138 },
+  reviews: { rating: '5.0', count: 145 },
   // Abre directamente la lista de reseñas del perfil de Google.
   googleReviewsUrl: 'https://search.google.com/local/reviews?placeid=ChIJx2ygEgAxY48RnHlQz5Fv2gI',
   social: {

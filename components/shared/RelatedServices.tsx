@@ -2,12 +2,13 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import { DOCTOR } from '@/lib/site';
 
-type Key = 'home' | 'invisalign' | 'brackets' | 'blanqueamiento' | 'doctora';
+type Key = 'home' | 'invisalign' | 'brackets' | 'blanqueamiento' | 'limpieza' | 'doctora';
 
 const ALL: { key: Key; href: string; title: string; text: string }[] = [
   { key: 'invisalign', href: '/invisalign', title: 'Invisalign', text: 'Alineadores transparentes con Invisalign Doctor Provider. De 18 a 24 meses aproximadamente, según el caso.' },
   { key: 'brackets', href: '/brackets', title: 'Brackets', text: 'Metálicos, cerámicos y autoligados. Controles cada 4 semanas y opciones para cada presupuesto.' },
   { key: 'blanqueamiento', href: '/blanqueamiento', title: 'Blanqueamiento dental', text: 'De 5 a 7 tonos más blanco en una sola sesión de 30 minutos.' },
+  { key: 'limpieza', href: '/limpieza-dental', title: 'Limpieza dental', text: 'Sarro, placa y manchas de café, té, vino y tabaco fuera en una sola cita.' },
   { key: 'doctora', href: DOCTOR.path, title: 'Dra. Melissa Reneé', text: 'Máster en Ortodoncia e Invisalign Doctor Provider. Ve tu caso de principio a fin.' },
 ];
 
@@ -21,7 +22,7 @@ export default function RelatedServices({ current }: { current: Key }) {
         <h2 className="font-display font-bold text-[clamp(32px,3.5vw,52px)] text-text leading-[1.1] mb-12">
           Otros tratamientos en The Tooth Boutique
         </h2>
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
           {items.map((item) => (
             <Link
               key={item.key}

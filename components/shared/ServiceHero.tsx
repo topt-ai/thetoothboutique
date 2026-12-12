@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, type ReactNode } from 'react';
 import Link from 'next/link';
 import { gsap } from 'gsap';
 import BrandsCarousel from '@/components/BrandsCarousel';
@@ -19,13 +19,15 @@ type Props = {
   image: string;
   imageAlt: string;
   imagePosition?: string;
+  // Animación o video en lugar de la foto: ocupa la columna derecha en escritorio y el fondo en celular.
+  media?: ReactNode;
 };
 
 // Hero de página interior. El H1 (servicio + ciudad) va en la línea pequeña tipo eyebrow,
 // igual que en la home; la frase grande es un <p>. La sección mide exactamente una
 // pantalla en escritorio para que el brand strip quede al filo sin hacer scroll.
 export default function ServiceHero({
-  breadcrumb, h1, eyebrow, taglineLine1, taglineLine2, text, chips, cta, secondary, image, imageAlt, imagePosition = 'center top',
+  breadcrumb, h1, eyebrow, taglineLine1, taglineLine2, text, chips, cta, secondary, image, imageAlt, imagePosition = 'center top', media,
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const imageRef = useRef<HTMLDivElement>(null);
@@ -42,19 +44,23 @@ export default function ServiceHero({
 
   return (
     <section ref={containerRef} className="relative min-h-[100dvh] md:h-[100dvh] bg-bg flex flex-col md:flex-row overflow-hidden">
+      {!media && (
+        <>
       {/* Mobile Background Image + Overlay */}
-      <div
-        className="absolute inset-0 md:hidden z-0"
-        style={{ backgroundImage: `url(${image})`, backgroundSize: 'cover', backgroundPosition: imagePosition }}
-      >
         <div
-          className="absolute inset-0"
-          style={{ background: 'linear-gradient(to bottom, rgba(15,76,92,0.15) 0%, rgba(15,76,92,0.6) 60%, rgba(15,76,92,0.85) 100%)' }}
-        />
-      </div>
+          className="absolute inset-0 md:hidden z-0"
+          style={{ backgroundImage: `url(${image})`, backgroundSize: 'cover', backgroundPosition: imagePosition }}
+        >
+          <div
+            className="absolute inset-0"
+            style={{ background: 'linear-gradient(to bottom, rgba(15,76,92,0.15) 0%, rgba(15,76,92,0.6) 60%, rgba(15,76,92,0.85) 100%)' }}
+          />
+        </div>
+        </>
+      )}
 
       {/* Left Copy */}
-      <div className="w-full md:w-[55%] flex flex-col justify-end md:justify-center px-[6%] md:pl-[8%] pt-28 md:pt-16 pb-[88px] md:pb-16 z-10 min-h-[100dvh] md:min-h-0 md:h-full">
+      <div className={`w-full md:w-[55%] flex flex-col justify-end md:justify-center px-[6%] md:pl-[8%] ${media ? 'pt-[36vh]' : 'pt-28'} md:pt-16 pb-[88px] md:pb-16 z-10 min-h-[100dvh] md:min-h-0 md:h-full`}>
         <nav aria-label="Migas de pan" className="hero-text-element font-mono text-[10px] text-[rgba(250,250,248,0.6)] md:text-muted uppercase tracking-wider mb-4">
           <Link href="/" className="hover:text-accent transition-colors">Inicio</Link> / {breadcrumb}
         </nav>
@@ -99,11 +105,20 @@ export default function ServiceHero({
         </div>
       </div>
 
-      {/* Right Image - Desktop Only */}
-      <div className="hidden md:block w-full md:w-[45%] h-full relative">
+      {/* Right Image - Desktop Only (con media, también es el fondo en celular) */}
+      <div className={media ? 'absolute inset-0 z-0 md:relative md:inset-auto md:block md:w-[45%] md:h-full' : 'hidden md:block w-full md:w-[45%] h-full relative'}>
         <div ref={imageRef} className="w-full h-full md:rounded-bl-[40px] overflow-hidden relative z-10">
-          <img src={image} alt={imageAlt} className="w-full h-full object-cover object-center" fetchPriority="high" />
-          <div className="absolute inset-0 bg-dark/15 pointer-events-none"></div>
+          {media ? (
+            <>
+              {media}
+              <div className="absolute inset-0 md:hidden pointer-events-none" style={{ background: 'linear-gradient(to bottom, rgba(15,76,92,0) 0%, rgba(15,76,92,0.35) 45%, rgba(15,76,92,0.92) 100%)' }} />
+            </>
+          ) : (
+            <>
+              <img src={image} alt={imageAlt} className="w-full h-full object-cover object-center" fetchPriority="high" />
+              <div className="absolute inset-0 bg-dark/15 pointer-events-none"></div>
+            </>
+          )}
         </div>
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-dark opacity-[0.06] rounded-[40%_60%_70%_30%/40%_50%_60%_50%] blur-3xl z-0 pointer-events-none mix-blend-multiply"></div>
       </div>
