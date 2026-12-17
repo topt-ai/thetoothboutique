@@ -119,7 +119,7 @@ export const limpiezaFaqs: FAQ[] = [
     question: '¿Es lo mismo una limpieza que un blanqueamiento?',
     answer: [
       'No. La limpieza retira lo que está encima del diente: sarro, placa y manchas de la superficie. Al terminar, tus dientes vuelven a su tono natural, limpios y sin manchas.',
-      'El blanqueamiento aclara el color del diente desde adentro con un gel profesional activado con luz LED. Con él los dientes quedan de 5 a 7 tonos más blancos que su tono natural, en una sola sesión de 30 minutos.',
+      'El blanqueamiento aclara el color del diente desde adentro con un gel profesional activado con luz LED. Con él los dientes quedan de 5 a 7 tonos más blancos que su tono natural, en una sola sesión de 30 a 40 minutos.',
       'Si quieres las dos cosas, lo ideal es empezar por la limpieza para que el gel actúe sobre un esmalte limpio.',
     ],
   },

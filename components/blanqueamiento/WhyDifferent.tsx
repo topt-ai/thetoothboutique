@@ -74,8 +74,8 @@ export default function WhyDifferent() {
             </h3>
             <div className="flex flex-col gap-5">
               {[
-                'Una sola sesión de 30 minutos',
-                'Resultado visible al salir',
+                'Una sola sesión de 30 a 40 minutos',
+                'Sin dolor, con encías y labios protegidos',
                 'Hasta 7 tonos más blanco ese mismo día',
               ].map((item, i) => (
                 <div key={i} className="flex items-start gap-3">

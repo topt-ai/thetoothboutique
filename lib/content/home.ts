@@ -17,7 +17,7 @@ export const homeFaqs: FAQ[] = [
   },
   {
     question: '¿Hacen blanqueamiento dental en la misma clínica?',
-    answer: 'Sí. Ofrecemos blanqueamiento dental profesional con resultados de 5 a 7 tonos más blanco en una sola sesión de 30 minutos.',
+    answer: 'Sí. Ofrecemos blanqueamiento dental profesional con resultados de 5 a 7 tonos más blanco en una sola sesión de 30 a 40 minutos.',
   },
   {
     question: '¿Qué incluye la evaluación inicial?',

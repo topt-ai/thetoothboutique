@@ -29,7 +29,7 @@ const service = serviceNode({
   name: m.serviceName,
   description: m.serviceDescription,
   image: m.image,
-  howPerformed: 'Gel blanqueador en concentración profesional aplicado sobre el esmalte con encías y labios protegidos, activado con luz LED durante una sola sesión de 30 minutos.',
+  howPerformed: 'Gel blanqueador en concentración profesional aplicado sobre el esmalte con encías y labios protegidos, activado con luz LED durante una sola sesión de 30 a 40 minutos.',
   followup: 'Dieta blanca durante 48 horas y profilaxis cada 6 meses. Sesión de mantenimiento opcional cada 12 a 18 meses.',
 });
 
@@ -38,9 +38,9 @@ const jsonLd = graph([
   doctorNode(),
   webPageNode({ path: m.path, name: m.title, description: m.description, about: { '@id': service['@id'] } }),
   service,
-  offeredServiceNode({ path: m.path, name: m.serviceName, description: m.serviceDescription, offer: null }),
+  offeredServiceNode({ path: m.path, name: m.serviceName, description: m.serviceDescription, offer: { name: 'Blanqueamiento dental en una sesión', price: SITE.prices.blanqueamiento } }),
   faqNode(blanqueamientoFaqs),
-  howToNode('Proceso de blanqueamiento dental en The Tooth Boutique', 'Cómo funciona el blanqueamiento dental en una sola sesión de 30 minutos.', blanqueamientoSteps),
+  howToNode('Proceso de blanqueamiento dental en The Tooth Boutique', 'Cómo funciona el blanqueamiento dental en una sola sesión de 30 a 40 minutos.', blanqueamientoSteps),
   breadcrumbNode([{ name: 'Blanqueamiento Dental', path: m.path }]),
 ]);
 
@@ -54,7 +54,7 @@ export default function BlanqueamientoPage() {
         id="como-funciona"
         titleLine1="Así de simple."
         titleLine2="Así de rápido."
-        intro="Una sola sesión de 30 minutos. Gel profesional, luz LED y resultado el mismo día."
+        intro="Una sola sesión de 30 a 40 minutos. Gel profesional, luz LED y resultado el mismo día."
         steps={blanqueamientoSteps}
         bg="bg"
       />
@@ -83,7 +83,7 @@ export default function BlanqueamientoPage() {
       <CTABanner
         line1="Tu sonrisa más blanca"
         line2="te espera."
-        text="Una sola sesión de 30 minutos. Sin varias visitas, sin esperar semanas. Escríbenos y agendamos."
+        text="Una sola sesión de 30 a 40 minutos. Sin varias visitas, sin esperar semanas. Escríbenos y agendamos."
         cta="Agendar cita por WhatsApp"
       />
     </main>
