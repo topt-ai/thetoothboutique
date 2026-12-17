@@ -114,7 +114,7 @@ export const blanqueamientoFaqs: FAQ[] = [
   },
   {
     question: '¿Cuánto cuesta el blanqueamiento dental?',
-    answer: `El costo del blanqueamiento dental varía según cada caso. Para darte un precio exacto, hacemos una evaluación inicial de $${SITE.prices.evaluacion} dólares que incluye escaneo 3D, fotos y diagnóstico completo, donde te entregamos un plan de tratamiento con las opciones para tu caso.`,
+    answer: `El costo del blanqueamiento dental varía según cada caso. Antes de blanquear, la doctora revisa tus dientes para confirmar que el tratamiento es seguro para ti, y ahí te da el precio exacto para tu caso. Escríbenos por WhatsApp y te contamos los detalles.`,
   },
   {
     question: '¿Cuántos tonos puedo blanquear realmente?',

@@ -10,7 +10,7 @@ const items = [
   },
   {
     title: 'Fotografías y radiografías',
-    body: 'Fotografías extraorales e intraorales, y radiografía panorámica, cefalométrica y 3D, tomadas en la misma clínica.',
+    body: 'Fotografías extraorales e intraorales, y radiografía panorámica y cefalométrica, tomadas en la misma clínica.',
   },
   {
     title: 'Diagnóstico y plan',

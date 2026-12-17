@@ -21,7 +21,7 @@ export const homeFaqs: FAQ[] = [
   },
   {
     question: '¿Qué incluye la evaluación inicial?',
-    answer: 'La evaluación incluye revisión clínica completa, escaneo 3D con tecnología iTero, fotografías extraorales e intraorales, radiografía panorámica, cefalométrica y 3D para analizar tu caso en detalle.',
+    answer: 'La evaluación incluye revisión clínica completa, escaneo 3D con tecnología iTero, fotografías extraorales e intraorales, radiografía panorámica y cefalométrica para analizar tu caso en detalle.',
   },
   {
     question: '¿Puedo iniciar tratamiento si ya tengo uno comenzado en otro lugar?',
@@ -36,8 +36,12 @@ export const homeFaqs: FAQ[] = [
     answer: `Estamos en ${SITE.address.full}.`,
   },
   {
-    question: '¿Cuánto cuesta la primera consulta o evaluación en The Tooth Boutique?',
-    answer: `La evaluación inicial incluye escaneo dental en 3D, fotos extraorales e intraorales, diagnóstico y entrega del plan de tratamiento, con un valor de $${SITE.prices.evaluacion} dólares. Adicionalmente se requieren dos radiografías, con un costo de $${SITE.prices.radiografia} dólares cada una, tomadas en la misma clínica.`,
+    question: '¿Cuánto cuesta la primera consulta o evaluación?',
+    answer: `La evaluación de ortodoncia cuesta $${SITE.prices.evaluacion} dólares y ya incluye todo: evaluación clínica con la Dra. Melissa Reneé, escaneo 3D con tecnología iTero, radiografía panorámica y cefalométrica, fotografías intraorales y extraorales, diagnóstico y plan de tratamiento. No te cobramos nada más ese día.`,
+  },
+  {
+    question: '¿Y si ya tengo radiografías recientes?',
+    answer: `Tráelas. Si tus radiografías panorámica y cefalométrica tienen menos de 6 meses y la doctora confirma que tienen buena calidad, la evaluación queda en $${SITE.prices.evaluacionConRadiografias} dólares. Si no se ven bien, hay que tomarlas de nuevo en la clínica y aplica el precio completo.`,
   },
   {
     question: '¿Cada cuánto debo hacerme una limpieza dental profesional?',

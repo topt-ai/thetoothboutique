@@ -71,15 +71,17 @@ const offerCatalog = {
       itemListElement: [
         {
           '@type': 'Offer',
+          name: 'Evaluación de ortodoncia con todo incluido',
           price: String(SITE.prices.evaluacion),
           priceCurrency: 'USD',
-          itemOffered: { '@type': 'MedicalProcedure', name: 'Consulta de Ortodoncia', description: 'Evaluación inicial con revisión clínica, escaneo 3D iTero, fotografías extraorales e intraorales, radiografía panorámica, cefalométrica y 3D, y plan de tratamiento personalizado.' },
+          itemOffered: { '@type': 'MedicalProcedure', name: 'Consulta de Ortodoncia', description: 'Evaluación inicial con todo incluido: evaluación clínica, escaneo 3D iTero, radiografía panorámica y cefalométrica, fotografías intraorales y extraorales, diagnóstico y plan de tratamiento personalizado. Sin cargos adicionales.' },
         },
         {
           '@type': 'Offer',
-          price: String(SITE.prices.radiografia),
+          name: 'Evaluación de ortodoncia con radiografías propias',
+          price: String(SITE.prices.evaluacionConRadiografias),
           priceCurrency: 'USD',
-          itemOffered: { '@type': 'MedicalProcedure', name: 'Radiografías Dentales', description: 'Radiografía panorámica, cefalométrica y 3D tomadas en la misma clínica. Costo por radiografía.' },
+          itemOffered: { '@type': 'MedicalProcedure', name: 'Consulta de Ortodoncia con radiografías recientes', description: 'Evaluación de ortodoncia para pacientes que traen radiografía panorámica y cefalométrica de menos de 6 meses, con calidad aprobada por la doctora. Incluye evaluación clínica, escaneo 3D, fotografías, diagnóstico y plan de tratamiento.' },
         },
         procedure('Retenedores', 'Retenedores fijos y removibles para mantener la posición de los dientes después del tratamiento de ortodoncia. Los removibles se imprimen en 3D en la clínica a partir del escaneo del paciente, con entrega más rápida y muchas veces el mismo día.'),
         procedure('Láser de fotobiomodulación (complemento opcional)', 'Complemento opcional al tratamiento de Invisalign o brackets, aplicado en las citas de control. Ayuda a acelerar el tratamiento y a reducir el dolor después de cada ajuste. El paciente decide si lo incluye en su plan.'),
@@ -244,10 +246,11 @@ export function serviceNode({ path, name, description, image, howPerformed, foll
 
 // El tratamiento como servicio de la clínica: proveedor, zonas y precio de la evaluación.
 // category apunta al MedicalProcedure de la misma página.
-// offer: por defecto la evaluación inicial; un servicio con precio fijo (la limpieza) pasa el suyo.
+// offer: por defecto la evaluación de ortodoncia; un servicio con precio fijo (la limpieza) pasa el suyo,
+// y null deja el servicio sin Offer (blanqueamiento, hasta tener su precio).
 export function offeredServiceNode({
-  path, name, description, offer = { name: 'Evaluación inicial de ortodoncia', price: SITE.prices.evaluacion },
-}: Pick<ServiceArgs, 'path' | 'name' | 'description'> & { offer?: { name: string; price: number } }) {
+  path, name, description, offer = { name: 'Evaluación de ortodoncia con todo incluido', price: SITE.prices.evaluacion },
+}: Pick<ServiceArgs, 'path' | 'name' | 'description'> & { offer?: { name: string; price: number } | null }) {
   return {
     '@type': 'Service',
     '@id': `${abs(path)}#offered-service`,
@@ -257,14 +260,16 @@ export function offeredServiceNode({
     category: { '@id': `${abs(path)}#service` },
     provider: { '@id': CLINIC_ID },
     areaServed,
-    offers: {
-      '@type': 'Offer',
-      name: offer.name,
-      price: String(offer.price),
-      priceCurrency: 'USD',
-      availability: 'https://schema.org/InStock',
-      url: abs(path),
-    },
+    ...(offer && {
+      offers: {
+        '@type': 'Offer',
+        name: offer.name,
+        price: String(offer.price),
+        priceCurrency: 'USD',
+        availability: 'https://schema.org/InStock',
+        url: abs(path),
+      },
+    }),
   };
 }
 
