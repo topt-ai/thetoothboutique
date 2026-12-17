@@ -4,12 +4,12 @@ import { SITE } from '@/lib/site';
 
 export const blanqueamientoMeta = {
   path: '/blanqueamiento',
-  title: 'Blanqueamiento Dental San Salvador | De 5 a 7 tonos más blanco en una sola sesión – The Tooth Boutique',
-  description: 'Blanqueamiento dental en San Salvador en una sola sesión de 30 minutos. Resultados de 5 a 7 tonos más blanco. Century Tower, Zona Rosa. Agenda tu cita.',
+  title: 'Blanqueamiento Dental San Salvador | De 5 a 7 tonos más blanco en una sola sesión · The Tooth Boutique',
+  description: 'Blanqueamiento dental en San Salvador en una sola sesión de 30 a 40 minutos. Resultados de 5 a 7 tonos más blanco. Century Tower, Zona Rosa. Agenda tu cita.',
   ogTitle: 'Blanqueamiento Dental San Salvador | The Tooth Boutique',
   image: '/blanqueamiento-dental-san-salvador.webp',
   serviceName: 'Blanqueamiento Dental San Salvador',
-  serviceDescription: 'Blanqueamiento dental profesional en San Salvador. De 5 a 7 tonos más blanco en una sola sesión de 30 minutos en The Tooth Boutique.',
+  serviceDescription: 'Blanqueamiento dental profesional en San Salvador. De 5 a 7 tonos más blanco en una sola sesión de 30 a 40 minutos en The Tooth Boutique.',
 };
 
 export const blanqueamientoHero = {
@@ -19,7 +19,7 @@ export const blanqueamientoHero = {
   taglineLine1: 'Una sonrisa más blanca.',
   taglineLine2: 'En una sola sesión.',
   text: 'Dale a tu sonrisa un nuevo comienzo. De 5 a 7 tonos más blanco después de una sola sesión.',
-  chips: ['Una sola sesión', '30 minutos', '5 a 7 tonos más blanco'],
+  chips: ['Una sola sesión', '30 a 40 minutos', '5 a 7 tonos más blanco'],
   cta: 'Agenda tu cita',
   secondary: { label: 'Ver cómo funciona', href: '#como-funciona' },
   image: blanqueamientoMeta.image,
@@ -28,7 +28,7 @@ export const blanqueamientoHero = {
 
 export const blanqueamientoSteps: Step[] = [
   { title: 'Llegas', body: 'Protegemos encías y labios para que el gel actúe solo sobre el esmalte.' },
-  { title: 'Aplicamos', body: 'Gel blanqueador en concentración profesional activado con luz LED durante 30 minutos. Sin dolor.' },
+  { title: 'Aplicamos', body: 'Gel blanqueador en concentración profesional activado con luz LED durante 30 a 40 minutos. Sin dolor.' },
   { title: 'Ves el resultado', body: 'Te entregamos un espejo. De 5 a 7 tonos más blanco ese mismo día. Sin esperas, sin varias sesiones.' },
 ];
 
@@ -76,7 +76,7 @@ export const blanqueamientoFaqs: FAQ[] = [
     question: '¿Cómo funciona el blanqueamiento dental en detalle?',
     answer: [
       'El blanqueamiento profesional usa un gel blanqueador en concentración alta que solo un odontólogo puede manejar de forma segura. El gel se aplica directamente sobre el esmalte, penetra el diente y deshace las manchas que causan el color amarillento u oscuro de los dientes. El resultado es un blanco más claro, sin alterar la estructura del diente.',
-      `En The Tooth Boutique, en ${SITE.address.full}, usamos un sistema de blanqueamiento que combina el gel con luz LED activadora. La luz acelera la acción del gel y permite obtener resultados de 5 a 7 tonos más blanco en una sola sesión de 30 minutos. Otros sistemas requieren varias citas repartidas en semanas para llegar al mismo nivel, y el cambio después de la primera suele ser poco visible.`,
+      `En The Tooth Boutique, en ${SITE.address.full}, usamos un sistema de blanqueamiento que combina el gel con luz LED activadora. La luz acelera la acción del gel y permite obtener resultados de 5 a 7 tonos más blanco en una sola sesión de 30 a 40 minutos. Otros sistemas requieren varias citas repartidas en semanas para llegar al mismo nivel, y el cambio después de la primera suele ser poco visible.`,
       'Antes del tratamiento protegemos las encías y los labios para que el gel solo actúe sobre el esmalte. No hay dolor: es uno de los procedimientos más sencillos que ofrecemos.',
     ],
   },
@@ -84,7 +84,7 @@ export const blanqueamientoFaqs: FAQ[] = [
     question: '¿Qué diferencia hay entre el blanqueamiento profesional y los kits caseros?',
     answer: [
       'Los kits caseros que se venden en farmacias o por internet usan un gel mucho más suave porque están pensados para ser manejados sin supervisión. Por seguridad, el cambio que producen es lento y limitado: meses de uso para uno o dos tonos, en el mejor de los casos.',
-      'El blanqueamiento profesional usa un gel mucho más concentrado, aplicado en un ambiente controlado donde el odontólogo protege los tejidos blandos antes de empezar. Eso lo hace seguro a corto plazo y mucho más efectivo: lo que un kit casero logra en meses, una sesión profesional lo logra en 30 minutos. Y como el procedimiento se hace una vez, no hay riesgo de uso prolongado, sensibilidad acumulada o lesiones en las encías por un mal ajuste.',
+      'El blanqueamiento profesional usa un gel mucho más concentrado, aplicado en un ambiente controlado donde el odontólogo protege los tejidos blandos antes de empezar. Eso lo hace seguro a corto plazo y mucho más efectivo: lo que un kit casero logra en meses, una sesión profesional lo logra en menos de una hora. Y como el procedimiento se hace una vez, no hay riesgo de uso prolongado, sensibilidad acumulada o lesiones en las encías por un mal ajuste.',
       'Otra diferencia importante: el blanqueamiento profesional incluye una evaluación previa con la Dra. Melissa Reneé. Si tienes caries, restauraciones, sensibilidad extrema o manchas que no responden al gel, te avisamos antes de gastar tiempo y dinero. Los kits caseros no tienen ese filtro.',
     ],
   },
@@ -114,7 +114,7 @@ export const blanqueamientoFaqs: FAQ[] = [
   },
   {
     question: '¿Cuánto cuesta el blanqueamiento dental?',
-    answer: `El costo del blanqueamiento dental varía según cada caso. Antes de blanquear, la doctora revisa tus dientes para confirmar que el tratamiento es seguro para ti, y ahí te da el precio exacto para tu caso. Escríbenos por WhatsApp y te contamos los detalles.`,
+    answer: `El blanqueamiento cuesta $${SITE.prices.blanqueamiento} dólares por la sesión completa, que dura de 30 a 40 minutos. Incluye la revisión previa con la doctora para confirmar que el tratamiento es seguro para ti. Sales el mismo día con tus dientes de 5 a 7 tonos más blancos y no necesitas volver para más sesiones.`,
   },
   {
     question: '¿Cuántos tonos puedo blanquear realmente?',

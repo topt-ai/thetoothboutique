@@ -61,7 +61,7 @@ const offerCatalog = {
       '@type': 'OfferCatalog',
       name: 'Blanqueamiento dental y limpieza profesional',
       itemListElement: [
-        procedure('Blanqueamiento Dental', 'Blanqueamiento dental profesional con resultados de 5 a 7 tonos más blanco en una sola sesión de 30 minutos.'),
+        procedure('Blanqueamiento Dental', `Blanqueamiento dental profesional con resultados de 5 a 7 tonos más blanco en una sola sesión de 30 a 40 minutos, con un costo de $${SITE.prices.blanqueamiento} y la revisión previa incluida.`),
         procedure('Limpieza Dental con Remoción de Manchas', `Limpieza dental profesional que elimina placa, sarro y manchas de café, té, vino y tabaco en la misma cita. Recomendada cada 6 meses, con un costo de $${SITE.prices.profilaxis} con la remoción de manchas incluida.`),
       ],
     },
@@ -247,7 +247,7 @@ export function serviceNode({ path, name, description, image, howPerformed, foll
 // El tratamiento como servicio de la clínica: proveedor, zonas y precio de la evaluación.
 // category apunta al MedicalProcedure de la misma página.
 // offer: por defecto la evaluación de ortodoncia; un servicio con precio fijo (la limpieza) pasa el suyo,
-// y null deja el servicio sin Offer (blanqueamiento, hasta tener su precio).
+// y null deja el servicio sin Offer.
 export function offeredServiceNode({
   path, name, description, offer = { name: 'Evaluación de ortodoncia con todo incluido', price: SITE.prices.evaluacion },
 }: Pick<ServiceArgs, 'path' | 'name' | 'description'> & { offer?: { name: string; price: number } | null }) {

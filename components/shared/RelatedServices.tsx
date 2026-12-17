@@ -7,7 +7,7 @@ type Key = 'home' | 'invisalign' | 'brackets' | 'blanqueamiento' | 'limpieza' | 
 const ALL: { key: Key; href: string; title: string; text: string }[] = [
   { key: 'invisalign', href: '/invisalign', title: 'Invisalign', text: 'Alineadores transparentes con Invisalign Doctor Provider. De 18 a 24 meses aproximadamente, según el caso.' },
   { key: 'brackets', href: '/brackets', title: 'Brackets', text: 'Metálicos, cerámicos y autoligados. Controles cada 4 semanas y opciones para cada presupuesto.' },
-  { key: 'blanqueamiento', href: '/blanqueamiento', title: 'Blanqueamiento dental', text: 'De 5 a 7 tonos más blanco en una sola sesión de 30 minutos.' },
+  { key: 'blanqueamiento', href: '/blanqueamiento', title: 'Blanqueamiento dental', text: 'De 5 a 7 tonos más blanco en una sola sesión de 30 a 40 minutos.' },
   { key: 'limpieza', href: '/limpieza-dental', title: 'Limpieza dental', text: 'Sarro, placa y manchas de café, té, vino y tabaco fuera en una sola cita.' },
   { key: 'doctora', href: DOCTOR.path, title: 'Dra. Melissa Reneé', text: 'Máster en Ortodoncia e Invisalign Doctor Provider. Ve tu caso de principio a fin.' },
 ];

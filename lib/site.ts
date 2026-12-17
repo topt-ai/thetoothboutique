@@ -69,6 +69,8 @@ export const SITE = {
     // Si el paciente trae radiografías de menos de 6 meses y la doctora aprueba su calidad.
     evaluacionConRadiografias: 75,
     profilaxis: 50,
+    // Blanqueamiento: una sesión de 30 a 40 minutos, revisión previa incluida.
+    blanqueamiento: 275,
   },
 } as const;
 

@@ -34,7 +34,7 @@ const services = [
     tag: 'Estética Dental',
     title: 'Blanqueamiento Dental',
     body: 'Una sola sesión para una sonrisa hasta 7 tonos más blanca. Sin varias visitas, sin esperar semanas. Resultado visible ese mismo día.',
-    bullets: ['Una sola sesión de 30 minutos', 'Resultado el mismo día', 'De 5 a 7 tonos más blanco'],
+    bullets: ['Una sola sesión de 30 a 40 minutos', 'Resultado el mismo día', 'De 5 a 7 tonos más blanco'],
     link: '/blanqueamiento',
   },
 ];
