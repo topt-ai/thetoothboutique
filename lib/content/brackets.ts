@@ -118,7 +118,7 @@ export const bracketsFaqs: FAQ[] = [
   },
   {
     question: '¿Cuánto cuesta el tratamiento de brackets en San Salvador?',
-    answer: `El costo de los brackets varía según la complejidad de cada caso. Para darte un precio exacto, hacemos una evaluación inicial de $${SITE.prices.evaluacion} dólares que incluye escaneo 3D, fotos y diagnóstico completo, donde te entregamos un plan de tratamiento con las opciones para tu caso.`,
+    answer: `El costo de los brackets varía según la complejidad de cada caso. Para darte un precio exacto, hacemos una evaluación inicial de $${SITE.prices.evaluacion} dólares con todo incluido: escaneo 3D, radiografía panorámica y cefalométrica, fotografías y diagnóstico. Ahí te entregamos un plan de tratamiento con las opciones para tu caso. Si traes radiografías de menos de 6 meses y la doctora aprueba su calidad, la evaluación queda en $${SITE.prices.evaluacionConRadiografias} dólares.`,
   },
   {
     question: '¿Cuántas veces vengo a control durante el tratamiento?',

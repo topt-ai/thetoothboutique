@@ -89,7 +89,7 @@ export const invisalignFaqs: FAQ[] = [
   },
   {
     question: '¿Cuánto cuesta el tratamiento con Invisalign?',
-    answer: `El costo de Invisalign varía según la complejidad de cada caso. Para darte un precio exacto, hacemos una evaluación inicial de $${SITE.prices.evaluacion} dólares que incluye escaneo 3D, fotos y diagnóstico completo, donde te entregamos un plan de tratamiento con las opciones para tu caso.`,
+    answer: `El costo de Invisalign varía según la complejidad de cada caso. Para darte un precio exacto, hacemos una evaluación inicial de $${SITE.prices.evaluacion} dólares con todo incluido: escaneo 3D, radiografía panorámica y cefalométrica, fotografías y diagnóstico. Ahí te entregamos un plan de tratamiento con las opciones para tu caso. Si traes radiografías de menos de 6 meses y la doctora aprueba su calidad, la evaluación queda en $${SITE.prices.evaluacionConRadiografias} dólares.`,
   },
   {
     question: '¿Qué hace diferente a Invisalign frente a los brackets tradicionales?',

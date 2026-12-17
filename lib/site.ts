@@ -64,8 +64,10 @@ export const SITE = {
     og: '/main%20tooth.webp',
   },
   prices: {
-    evaluacion: 65,
-    radiografia: 20,
+    // Evaluación de ortodoncia con todo incluido (radiografías incluidas).
+    evaluacion: 125,
+    // Si el paciente trae radiografías de menos de 6 meses y la doctora aprueba su calidad.
+    evaluacionConRadiografias: 75,
     profilaxis: 50,
   },
 } as const;
