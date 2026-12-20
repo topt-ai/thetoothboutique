@@ -40,6 +40,11 @@ export default function Footer() {
             <a href={`tel:${SITE.phone}`} className="font-body font-light text-[12px] text-[#FAFAF8]/50 hover:text-accent transition-colors">{SITE.phoneDisplay}</a>
             <a href={`mailto:${SITE.email}`} className="font-body font-light text-[12px] text-[#FAFAF8]/50 hover:text-accent transition-colors">{SITE.email}</a>
             <p className="font-body font-light text-[12px] text-[#FAFAF8]/50 mt-2">{SITE.hours.short}</p>
+            <div className="flex items-center gap-4 mt-2">
+              <a href={SITE.social.instagram} target="_blank" rel="noopener noreferrer me" className="font-body font-light text-[12px] text-[#FAFAF8]/50 hover:text-accent transition-colors">Instagram</a>
+              <a href={SITE.social.facebook} target="_blank" rel="noopener noreferrer me" className="font-body font-light text-[12px] text-[#FAFAF8]/50 hover:text-accent transition-colors">Facebook</a>
+              <a href={SITE.social.tiktok} target="_blank" rel="noopener noreferrer me" className="font-body font-light text-[12px] text-[#FAFAF8]/50 hover:text-accent transition-colors">TikTok</a>
+            </div>
           </div>
         </div>
 
