@@ -20,8 +20,8 @@ export const SITE = {
   geo: { lat: '13.6912581', lng: '-89.2373773' },
   hours: {
     weekdays: 'Lunes a Viernes 9:30 a.m. a 6:00 p.m.',
-    saturday: 'Sábado 9:00 a.m. a 1:00 p.m.',
-    short: 'Lun a Vie 9:30 a 6:00 p.m. · Sáb 9:00 a 1:00 p.m.',
+    saturday: 'Sábado 10:00 a.m. a 5:00 p.m.',
+    short: 'Lun a Vie 9:30 a 6:00 p.m. · Sáb 10:00 a 5:00 p.m.',
   },
   placeId: 'ChIJx2ygEgAxY48RnHlQz5Fv2gI',
   mapUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJx2ygEgAxY48RnHlQz5Fv2gI',
