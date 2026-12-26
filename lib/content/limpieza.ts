@@ -100,7 +100,7 @@ export const limpiezaFaqs: FAQ[] = [
   {
     question: '¿Cuánto cuesta la limpieza dental?',
     answer: [
-      `En The Tooth Boutique la limpieza dental cuesta $${PRICE} dólares y ya incluye la remoción de manchas. No es un cargo aparte: en la misma cita retiramos el sarro, la placa y las manchas de café, té, vino y tabaco.`,
+      `En The Tooth Boutique la limpieza dental tiene un valor de $${PRICE} dólares y ya incluye la remoción de manchas. No es un cargo aparte: en la misma cita retiramos el sarro, la placa y las manchas de café, té, vino y tabaco.`,
       `Estamos en ${SITE.address.full}. Para agendar, escríbenos por WhatsApp al ${SITE.phoneDisplay}.`,
     ],
   },

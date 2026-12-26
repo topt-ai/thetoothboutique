@@ -114,7 +114,7 @@ export const blanqueamientoFaqs: FAQ[] = [
   },
   {
     question: '¿Cuánto cuesta el blanqueamiento dental?',
-    answer: `El blanqueamiento cuesta $${SITE.prices.blanqueamiento} dólares por la sesión completa, que dura de 30 a 40 minutos. Incluye la revisión previa con la doctora para confirmar que el tratamiento es seguro para ti. Sales el mismo día con tus dientes de 5 a 7 tonos más blancos y no necesitas volver para más sesiones.`,
+    answer: `El blanqueamiento tiene un valor de $${SITE.prices.blanqueamiento} dólares por la sesión completa, que dura de 30 a 40 minutos. Incluye la revisión previa con la doctora para confirmar que el tratamiento es seguro para ti. Sales el mismo día con tus dientes de 5 a 7 tonos más blancos y no necesitas volver para más sesiones.`,
   },
   {
     question: '¿Cuántos tonos puedo blanquear realmente?',

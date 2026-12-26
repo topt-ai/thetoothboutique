@@ -37,7 +37,7 @@ export const homeFaqs: FAQ[] = [
   },
   {
     question: '¿Cuánto cuesta la primera consulta o evaluación?',
-    answer: `La evaluación de ortodoncia cuesta $${SITE.prices.evaluacion} dólares y ya incluye todo: evaluación clínica con la Dra. Melissa Reneé, escaneo 3D con tecnología iTero, radiografía panorámica y cefalométrica, fotografías intraorales y extraorales, diagnóstico y plan de tratamiento. No te cobramos nada más ese día.`,
+    answer: `La evaluación de ortodoncia tiene un valor de $${SITE.prices.evaluacion} dólares y ya incluye todo: evaluación clínica con la Dra. Melissa Reneé, escaneo 3D con tecnología iTero, radiografía panorámica y cefalométrica, fotografías intraorales y extraorales, diagnóstico y plan de tratamiento. No te cobramos nada más ese día.`,
   },
   {
     question: '¿Y si ya tengo radiografías recientes?',
@@ -45,7 +45,7 @@ export const homeFaqs: FAQ[] = [
   },
   {
     question: '¿Cada cuánto debo hacerme una limpieza dental profesional?',
-    answer: `Se recomienda una profilaxis o limpieza dental profesional cada 6 meses. En The Tooth Boutique tiene un costo de $${SITE.prices.profilaxis} dólares.`,
+    answer: `Se recomienda una profilaxis o limpieza dental profesional cada 6 meses. En The Tooth Boutique tiene un valor de $${SITE.prices.profilaxis} dólares.`,
   },
   {
     question: '¿La profilaxis dental quita las manchas de los dientes?',

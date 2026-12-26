@@ -61,7 +61,7 @@ export const doctoraFaqs: FAQ[] = [
   },
   {
     question: '¿Qué incluye la primera consulta con la doctora?',
-    answer: `La evaluación inicial cuesta $${SITE.prices.evaluacion} dólares con todo incluido: evaluación clínica con la Dra. Melissa Reneé, escaneo 3D con tecnología iTero, radiografía panorámica y cefalométrica, fotografías intraorales y extraorales, diagnóstico y plan de tratamiento. Si traes radiografías de menos de 6 meses y la doctora aprueba su calidad, queda en $${SITE.prices.evaluacionConRadiografias} dólares.`,
+    answer: `La evaluación inicial tiene un valor de $${SITE.prices.evaluacion} dólares con todo incluido: evaluación clínica con la Dra. Melissa Reneé, escaneo 3D con tecnología iTero, radiografía panorámica y cefalométrica, fotografías intraorales y extraorales, diagnóstico y plan de tratamiento. Si traes radiografías de menos de 6 meses y la doctora aprueba su calidad, queda en $${SITE.prices.evaluacionConRadiografias} dólares.`,
   },
   {
     question: '¿Cómo agendo una cita?',
