@@ -24,8 +24,8 @@ export default function DoctorMini({
   subtitle,
   text,
   bullets = [],
-  image = '/radiografia.webp',
-  imageAlt = 'Radiografía panorámica usada para planificación de ortodoncia en The Tooth Boutique, San Salvador',
+  image = SITE.images.doctor,
+  imageAlt = 'Dra. Melissa Reneé, ortodoncista, en la clínica The Tooth Boutique, San Salvador',
   cta = 'Agenda tu consulta',
   bg = 'bg',
 }: Props) {

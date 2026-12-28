@@ -160,3 +160,58 @@ html.lenis, html.lenis body {
 .btn-glass-light:active {
   transform: translateY(0px);
 }
+
+/* Sección final de cita: panel de vidrio sobre esferas en los tonos de la marca */
+.cta-glass {
+  background: linear-gradient(135deg, rgba(255,255,255,0.66) 0%, rgba(255,255,255,0.42) 50%, rgba(255,255,255,0.58) 100%);
+  /* Sin la versión -webkit-: si van las dos, el build borra la estándar y Chrome no desenfoca. */
+  backdrop-filter: blur(22px) saturate(1.6);
+  border: 1px solid rgba(255,255,255,0.75);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,0.9),
+    0 24px 64px rgba(15,76,92,0.14),
+    0 2px 8px rgba(15,76,92,0.06);
+}
+
+.cta-orb {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  animation: cta-float 14s ease-in-out infinite alternate;
+}
+
+.cta-orb-dark {
+  width: clamp(170px, 25vw, 320px);
+  aspect-ratio: 1;
+  right: -8%;
+  top: -64px;
+  background: radial-gradient(circle at 32% 28%, #5FB4C4 0%, #1D6E82 45%, #0F4C5C 100%);
+}
+
+.cta-orb-cyan {
+  width: clamp(180px, 24vw, 310px);
+  aspect-ratio: 1;
+  left: -5%;
+  bottom: -52px;
+  background: radial-gradient(circle at 35% 30%, #D5F8FD 0%, #6FE3F3 45%, #22D3EE 100%);
+  animation-duration: 18s;
+  animation-direction: alternate-reverse;
+}
+
+.cta-orb-small {
+  width: clamp(56px, 7vw, 92px);
+  aspect-ratio: 1;
+  left: 17%;
+  top: -34px;
+  background: radial-gradient(circle at 35% 30%, #A9DCE5 0%, #3E93A5 100%);
+  animation-duration: 11s;
+}
+
+@keyframes cta-float {
+  from { transform: translate3d(0, -8px, 0); }
+  to { transform: translate3d(0, 14px, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta-orb { animation: none; }
+}
