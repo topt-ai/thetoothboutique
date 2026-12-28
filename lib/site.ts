@@ -58,8 +58,9 @@ export const SITE = {
     { name: 'Lomas de San Francisco', type: 'Place' },
   ],
   images: {
-    hero: '/main tooth.webp',
-    doctor: '/dra-melissa-renee-ortodoncista-the-tooth-boutique.webp',
+    hero: '/dra-melissa-renee-hero-the-tooth-boutique.webp',
+    // Retrato de la doctora: todas las secciones de la Dra. Melissa Reneé.
+    doctor: '/main%20tooth.webp',
     logo: '/tooth-logo-v2.webp',
     og: '/main%20tooth.webp',
   },

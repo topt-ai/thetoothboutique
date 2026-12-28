@@ -3,6 +3,7 @@
 import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import BrandsCarousel from '@/components/BrandsCarousel';
+import { SITE } from '@/lib/site';
 
 export default function Hero() {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -50,21 +51,15 @@ export default function Hero() {
       id="inicio"
       className="relative min-h-[100dvh] md:h-[100dvh] bg-bg flex flex-col md:flex-row overflow-hidden"
     >
-      {/* Mobile Background Image + Overlay */}
-      <div
-        className="absolute inset-0 md:hidden z-0"
-        style={{
-          backgroundImage: 'url(/main%20tooth.webp)',
-          backgroundSize: 'auto 130%',
-          backgroundPosition: 'right 30% top 75%',
-        }}
-      >
+      {/* Foto en celular: ocupa la parte de arriba y se funde con el fondo, para que el texto no tape la cara. */}
+      <div className="absolute inset-0 md:hidden z-0 bg-dark">
         <div
-          className="absolute inset-0"
-          style={{
-            background: 'linear-gradient(to bottom, rgba(15,76,92,0.15) 0%, rgba(15,76,92,0.6) 60%, rgba(15,76,92,0.85) 100%)',
-          }}
-        />
+          className="absolute inset-x-0 top-0 h-[60%] bg-cover bg-no-repeat"
+          style={{ backgroundImage: `url(${SITE.images.hero})`, backgroundPosition: '50% top' }}
+        >
+          {/* 2px de más: sin eso queda una línea fina donde termina la foto. */}
+          <div className="absolute inset-x-0 top-0 -bottom-[2px]" style={{ background: 'linear-gradient(to bottom, rgba(15,76,92,0.10) 0%, rgba(15,76,92,0.12) 38%, rgba(15,76,92,0.55) 56%, rgba(15,76,92,0.82) 78%, #0F4C5C 97%)' }} />
+        </div>
       </div>
 
       {/* Left Copy */}
@@ -118,9 +113,9 @@ export default function Hero() {
           className="w-full h-full md:rounded-bl-[40px] overflow-hidden relative z-10"
         >
           <img
-            src="/main tooth.webp"
-            alt="Dra. Melissa Reneé, ortodoncista en The Tooth Boutique, San Salvador"
-            className="w-full h-full object-cover object-center"
+            src={SITE.images.hero}
+            alt="Dra. Melissa Reneé, ortodoncista en San Salvador, con un estuche de retenedores"
+            className="w-full h-full object-cover object-[47%_center]"
             referrerPolicy="no-referrer"
             fetchPriority="high"
           />

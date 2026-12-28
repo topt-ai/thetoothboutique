@@ -45,7 +45,8 @@ export default function DoctoraPage() {
         secondary={{ label: 'Conocer su formación', href: '#formacion' }}
         image={SITE.images.doctor}
         imageAlt="Dra. Melissa Reneé, ortodoncista en The Tooth Boutique, San Salvador"
-        imagePosition="right 20%"
+        imagePosition="30% top"
+        portrait
       />
 
       {/* Bio */}

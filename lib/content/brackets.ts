@@ -7,7 +7,7 @@ export const bracketsMeta = {
   title: 'Brackets en San Salvador | Ortodoncia moderna y rápida – The Tooth Boutique',
   description: 'Brackets metálicos, cerámicos y autoligados en San Salvador. Ortodoncia precisa con la Dra. Melissa Reneé. Zona Rosa, Century Tower. Agenda tu cita.',
   ogTitle: 'Brackets San Salvador | The Tooth Boutique',
-  image: '/brackets-san-salvador-clinica.webp',
+  image: '/brackets-radiografia-san-salvador.webp',
   serviceName: 'Brackets San Salvador',
   serviceDescription: `Brackets metálicos, cerámicos y autoligados en San Salvador. Ortodoncia precisa con la Dra. Melissa Reneé en ${SITE.address.full}.`,
 };
@@ -23,7 +23,7 @@ export const bracketsHero = {
   cta: 'Agenda tu consulta',
   secondary: { label: 'Ver opciones de brackets', href: '#opciones' },
   image: bracketsMeta.image,
-  imageAlt: 'Tratamiento de ortodoncia con brackets en The Tooth Boutique, San Salvador',
+  imageAlt: 'Revisión de una radiografía panorámica antes del tratamiento con brackets en The Tooth Boutique, San Salvador',
 };
 
 export const bracketsSteps: Step[] = [

@@ -19,6 +19,8 @@ type Props = {
   image: string;
   imageAlt: string;
   imagePosition?: string;
+  // Retrato: en celular la foto ocupa la parte de arriba, para que el texto no tape la cara.
+  portrait?: boolean;
   // Animación o video en lugar de la foto: ocupa la columna derecha en escritorio y el fondo en celular.
   media?: ReactNode;
 };
@@ -27,7 +29,7 @@ type Props = {
 // igual que en la home; la frase grande es un <p>. La sección mide exactamente una
 // pantalla en escritorio para que el brand strip quede al filo sin hacer scroll.
 export default function ServiceHero({
-  breadcrumb, h1, eyebrow, taglineLine1, taglineLine2, text, chips, cta, secondary, image, imageAlt, imagePosition = 'center top', media,
+  breadcrumb, h1, eyebrow, taglineLine1, taglineLine2, text, chips, cta, secondary, image, imageAlt, imagePosition = 'center top', portrait = false, media,
 }: Props) {
   const containerRef = useRef<HTMLDivElement>(null);
   const imageRef = useRef<HTMLDivElement>(null);
@@ -44,7 +46,18 @@ export default function ServiceHero({
 
   return (
     <section ref={containerRef} className="relative min-h-[100dvh] md:h-[100dvh] bg-bg flex flex-col md:flex-row overflow-hidden">
-      {!media && (
+      {!media && portrait && (
+        <div className="absolute inset-0 md:hidden z-0 bg-dark">
+          <div
+            className="absolute inset-x-0 top-0 h-[70%] bg-cover bg-no-repeat"
+            style={{ backgroundImage: `url(${image})`, backgroundPosition: imagePosition }}
+          >
+            {/* 2px de más: sin eso queda una línea fina donde termina la foto. */}
+            <div className="absolute inset-x-0 top-0 -bottom-[2px]" style={{ background: 'linear-gradient(to bottom, rgba(15,76,92,0.10) 0%, rgba(15,76,92,0.15) 32%, rgba(15,76,92,0.55) 43%, rgba(15,76,92,0.8) 66%, #0F4C5C 97%)' }} />
+          </div>
+        </div>
+      )}
+      {!media && !portrait && (
         <>
       {/* Mobile Background Image + Overlay */}
         <div
